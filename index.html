@@ -3,235 +3,176 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>RoopHub - Online Shopping Store</title>
-    <meta name="description" content="Shop quality products at great prices on RoopHub. Explore fashion, electronics, home essentials and more.">
+    <title>RoopHub - Smart Shopping</title>
+    <meta name="description" content="Discover useful products and trusted shopping recommendations on RoopHub.">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
-
 <body>
 
-<!-- HEADER -->
-<header class="header">
-    <a href="http://127.0.0.2:5500/index.html#" class="logo">
-        <span class="logo-icon">TC</span>
-        <span class="red">TECH</span><span class="black">CYCO</span>
-    </a>
+    <!-- HEADER -->
+    <header class="header">
+        <a href="index.html" class="logo" aria-label="RoopHub Home">
+            <!-- Small RoopHub logo mark (SVG image) -->
+            <svg class="logo-image" viewBox="0 0 64 64" role="img" aria-label="RoopHub logo">
+                <rect x="2" y="2" width="60" height="60" rx="17" fill="#d71920"/>
+                <path d="M19 45V19h14c8 0 13 4 13 11 0 5-3 9-8 10l9 5H34l-7-5v5h-8zm8-12h6c3 0 5-1 5-4s-2-4-5-4h-6v8z" fill="#fff"/>
+            </svg>
+            <span class="brand-name"><span>Roop</span>Hub</span>
+        </a>
 
-    <button class="menu-btn" id="menuBtn">
-        <i class="fas fa-bars"></i>
-    </button>
-</header>
-
-<!-- MOBILE MENU -->
-<nav class="mobile-menu" id="mobileMenu">
-    <a href="index.html">Home</a>
-    <a href="#products">Shop Products</a>
-    <a href="#about">About Us</a>
-    <a href="#partners">Affiliate Partners</a>
-    <a href="#footer">Contact</a>
-</nav>
-
-<!-- MOVING BANNER -->
-<section class="banner-section">
-
-    <div class="banner-slider" id="bannerSlider">
-
-        <div class="banner-slide active">
-            <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=85" alt="Home Collection">
-            <div class="banner-content">
-                <span>WELCOME TO ROOPHUB</span>
-                <h1>Everything For Your Perfect Home</h1>
-                <p>Discover quality products at amazing prices.</p>
-                <a href="#products">SHOP NOW</a>
-            </div>
-        </div>
-
-        <div class="banner-slide">
-            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1400&q=85" alt="Fashion Collection">
-            <div class="banner-content">
-                <span>NEW COLLECTION</span>
-                <h1>Upgrade Your Everyday Style</h1>
-                <p>Find products that match your lifestyle.</p>
-                <a href="#products">EXPLORE NOW</a>
-            </div>
-        </div>
-
-        <div class="banner-slide">
-            <img src="https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&w=1400&q=85" alt="Electronics">
-            <div class="banner-content">
-                <span>SMART SHOPPING</span>
-                <h1>Discover Amazing Gadgets</h1>
-                <p>Explore useful technology and electronics.</p>
-                <a href="#products">VIEW PRODUCTS</a>
-            </div>
-        </div>
-
-    </div>
-
-    <button class="banner-arrow prev" id="prevBanner">
-        <i class="fas fa-chevron-left"></i>
-    </button>
-
-    <button class="banner-arrow next" id="nextBanner">
-        <i class="fas fa-chevron-right"></i>
-    </button>
-
-    <div class="banner-dots" id="bannerDots"></div>
-
-</section>
-
-<!-- SEARCH BAR -->
-<section class="search-section">
-    <div class="search-box">
-        <i class="fas fa-search"></i>
-        <input type="text" id="searchInput" placeholder="Search best product...">
-        <button id="searchBtn">
-            <i class="fas fa-search"></i>
+        <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+            <i class="fas fa-bars"></i>
         </button>
-    </div>
-</section>
+    </header>
 
-<!-- MOVING OFFER TEXT -->
-<div class="offer-bar">
-    <div class="offer-track">
-        <span>Welcome to RoopHub! Get Amazing Deals on Your Favourite Products</span>
-        <span>Discover Great Products at Great Prices!</span>
-        <span>Shop Smart. Shop Better. Shop RoopHub!</span>
-        <span>Welcome to RoopHub! Get Amazing Deals on Your Favourite Products</span>
-    </div>
-</div>
+    <!-- MOBILE MENU -->
+    <nav class="mobile-menu" id="mobileMenu">
+        <a href="index.html">Home</a>
+        <a href="#products">Shop Products</a>
+        <a href="#about">About Us</a>
+        <a href="#partners">Affiliate Partners</a>
+        <a href="#footer">Contact</a>
+    </nav>
 
-<!-- PRODUCTS -->
-<section class="products-section" id="products">
+    <!-- BANNER -->
+    <section class="banner-section">
+        <div class="banner-slider" id="bannerSlider">
+            <div class="banner-slide active">
+                <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=85" alt="Home collection">
+                <div class="banner-content">
+                    <span>WELCOME TO ROOPHUB</span>
+                    <h1>Everything For Your Perfect Home</h1>
+                    <p>Discover useful products and smart shopping recommendations.</p>
+                    <a href="#products">SHOP NOW</a>
+                </div>
+            </div>
 
-    <div class="section-heading">
-        <h2>Explore Our Products</h2>
-        <p>Discover products selected for your everyday needs.</p>
-    </div>
+            <div class="banner-slide">
+                <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1400&q=85" alt="Fashion collection">
+                <div class="banner-content">
+                    <span>NEW COLLECTION</span>
+                    <h1>Upgrade Your Everyday Style</h1>
+                    <p>Find products that match your lifestyle.</p>
+                    <a href="#products">EXPLORE NOW</a>
+                </div>
+            </div>
 
-    <div class="product-grid" id="productGrid">
+            <div class="banner-slide">
+                <img src="https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&w=1400&q=85" alt="Electronics collection">
+                <div class="banner-content">
+                    <span>SMART SHOPPING</span>
+                    <h1>Discover Amazing Gadgets</h1>
+                    <p>Explore useful technology and electronics.</p>
+                    <a href="#products">VIEW PRODUCTS</a>
+                </div>
+            </div>
+        </div>
 
-        <!-- Products JavaScript se load honge -->
+        <button class="banner-arrow prev" id="prevBanner" aria-label="Previous banner">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+        <button class="banner-arrow next" id="nextBanner" aria-label="Next banner">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+        <div class="banner-dots" id="bannerDots"></div>
+    </section>
 
-    </div>
+    <!-- SEARCH -->
+    <section class="search-section">
+        <div class="search-box">
+            <i class="fas fa-search"></i>
+            <input type="search" id="searchInput" placeholder="Search products..." aria-label="Search products">
+            <button id="searchBtn" aria-label="Search"><i class="fas fa-search"></i></button>
+        </div>
+    </section>
 
-    <p class="no-results" id="noResults">
-        No products found. Try another search.
-    </p>
-
-</section>
-
-<!-- AFFILIATE PARTNERS -->
-<section class="partners-section" id="partners">
-
-    <h2>Shop with our e-commerce affiliate partners</h2>
-
-    <p>
-        RoopHub is affiliated with Amazon, Meesho, Flipkart,
-        Myntra, and ClickBank. We may earn a commission when
-        you shop through our links, at no extra cost to you.
-    </p>
-
-    <div class="partner-slider">
-        <div class="partner-track">
-
-            <div class="partner-logo">amazon</div>
-            <div class="partner-logo myntra">Myntra</div>
-            <div class="partner-logo">CLICKBANK</div>
-            <div class="partner-logo flipkart">Flipkart</div>
-            <div class="partner-logo meesho">Meesho</div>
-
-            <div class="partner-logo">amazon</div>
-            <div class="partner-logo myntra">Myntra</div>
-            <div class="partner-logo">CLICKBANK</div>
-            <div class="partner-logo flipkart">Flipkart</div>
-            <div class="partner-logo meesho">Meesho</div>
-
+    <!-- OFFER BAR -->
+    <div class="offer-bar">
+        <div class="offer-track">
+            <span>Welcome to RoopHub! Discover products for everyday needs.</span>
+            <span>Explore useful products and trusted recommendations.</span>
+            <span>Shop Smart. Shop Better. Shop RoopHub!</span>
+            <span>Welcome to RoopHub! Discover products for everyday needs.</span>
         </div>
     </div>
 
-</section>
+    <!-- PRODUCTS -->
+    <section class="products-section" id="products">
+        <div class="section-heading">
+            <h2>Explore Our Products</h2>
+            <p>Discover products selected for your everyday needs.</p>
+        </div>
+        <div class="product-grid" id="productGrid"></div>
+        <p class="no-results" id="noResults">No products found. Try another search.</p>
+    </section>
 
-<!-- ABOUT -->
-<section class="about-section" id="about">
+    <!-- AFFILIATE PARTNERS -->
+    <section class="partners-section" id="partners">
+        <h2>Our Shopping Partners</h2>
+        <p>RoopHub may earn a commission when you shop through our affiliate links, at no extra cost to you. Product purchases are completed on the partner's website.</p>
+        <div class="partner-slider">
+            <div class="partner-track">
+                <div class="partner-logo amazon">amazon</div>
+                <div class="partner-logo myntra">Myntra</div>
+                <div class="partner-logo clickbank">CLICKBANK</div>
+                <div class="partner-logo flipkart">Flipkart</div>
+                <div class="partner-logo meesho">Meesho</div>
+                <div class="partner-logo amazon">amazon</div>
+                <div class="partner-logo myntra">Myntra</div>
+                <div class="partner-logo clickbank">CLICKBANK</div>
+                <div class="partner-logo flipkart">Flipkart</div>
+                <div class="partner-logo meesho">Meesho</div>
+            </div>
+        </div>
+    </section>
 
-    <div class="about-logo">
-       <span class="logo-icon">TC</span>
-        <span class="red">TECH</span><span class="black">CYCO</span>
-    </div>
+    <!-- ABOUT -->
+    <section class="about-section" id="about">
+        <div class="about-brand">
+            <svg class="logo-image" viewBox="0 0 64 64" role="img" aria-label="RoopHub logo">
+                <rect x="2" y="2" width="60" height="60" rx="17" fill="#d71920"/>
+                <path d="M19 45V19h14c8 0 13 4 13 11 0 5-3 9-8 10l9 5H34l-7-5v5h-8zm8-12h6c3 0 5-1 5-4s-2-4-5-4h-6v8z" fill="#fff"/>
+            </svg>
+            <span class="brand-name"><span>Roop</span>Hub</span>
+        </div>
+        <p>RoopHub helps visitors discover useful products through affiliate partnerships. We aim to make product research easier by sharing product details, recommendations, and links to shopping partners.</p>
+    </section>
 
-    <p>
-        RoopHub is a trusted online marketplace offering quality
-        products through affiliate partnerships and e-commerce.
-        Our mission is to provide authentic products, competitive
-        prices, and a reliable shopping experience across
-        multiple categories.
-    </p>
-
-</section>
-
-<!-- FOOTER -->
-<footer class="footer" id="footer">
-
-    <div class="footer-container">
-
-        <div class="footer-column">
-            <h3>Quick Links</h3>
-            <a href="index.html">Home</a>
-            <a href="about.html">About</a>
-            <a href="affiliate-disclosure.html">Affiliate Disclosure</a>
-            <a href="privacy-policy.html">Privacy Policy</a>
-            <a href="terms.html">Terms of Service</a>
-            <a href="disclaimer.html">Disclaimer</a>
+    <!-- FOOTER -->
+    <footer class="footer" id="footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="affiliate-disclosure.html">Affiliate Disclosure</a>
+                <a href="privacy-policy.html">Privacy Policy</a>
+                <a href="terms.html">Terms of Service</a>
+                <a href="disclaimer.html">Disclaimer</a>
+            </div>
+            <div class="footer-column">
+                <h3>Information</h3>
+                <a href="faq.html">FAQ</a>
+                <a href="contact.html">Contact</a>
+                <a href="important-info.html">Important Information</a>
+            </div>
         </div>
 
-        <div class="footer-column">
-            <h3>Customer Service</h3>
-            <a href="faq.html">FAQ</a>
-            <a href="terms.html">Terms of Service</a>
-            <a href="contact.html">Contact</a>
-            <a href="returns.html">Returns</a>
-            <a href="important-info.html">Important Info.</a>
+        <div class="social-section">
+            <h3>Connect With Us</h3>
+            <div class="social-icons">
+                <a href="#" class="facebook" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="whatsapp" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                <a href="#" class="twitter" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="youtube" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                <a href="#" class="telegram" aria-label="Telegram"><i class="fab fa-telegram-plane"></i></a>
+            </div>
         </div>
 
-    </div>
+        <div class="copyright">© 2026 RoopHub. All rights reserved.</div>
+    </footer>
 
-    <div class="social-section">
-        <h3>Connect With Us</h3>
-
-        <div class="social-icons">
-
-            <a href="#" class="facebook">
-                <i class="fab fa-facebook-f"></i>
-            </a>
-
-            <a href="#" class="whatsapp">
-                <i class="fab fa-whatsapp"></i>
-            </a>
-
-            <a href="#" class="twitter">
-                <i class="fab fa-twitter"></i>
-            </a>
-
-            <a href="#" class="youtube">
-                <i class="fab fa-youtube"></i>
-            </a>
-
-            <a href="#" class="telegram">
-                <i class="fab fa-telegram-plane"></i>
-            </a>
-
-        </div>
-    </div>
-
-    <div class="copyright">
-        © 2026 TechCyco. All rights reserved.
-    </div>
-
-</footer>
-
-<script src="script.js"></script>
-
+    <script src="script.js"></script>
 </body>
 </html>
