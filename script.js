@@ -65,7 +65,7 @@ const products = [
     {
         name: "Portable USB Charger Secret Storage Box",
         image: "https://images.unsplash.com/photo-1609592806596-b43bada6f4c5?auto=format&fit=crop&w=700&q=85",
-        price: "3094", oldPrice: "4948", discount: "38%", rating: "3.2", link: "#"
+        price: "3094", oldPrice: "4948", discount: "38%", rating: "3.2", link: "Mainfolder/product1/index.html"
     },
     {
         name: "Remote Control Stunt Car 4WD 360 Degree",
