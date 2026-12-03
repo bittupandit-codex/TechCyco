@@ -62,10 +62,10 @@ resetBannerTimer();
 // PRODUCT DATA
 // Replace each link "#" with the correct affiliate product URL before publishing.
 const products = [
-    {
-        name: "Portable USB Charger Secret Storage Box",
-        image: "https://images.unsplash.com/photo-1609592806596-b43bada6f4c5?auto=format&fit=crop&w=700&q=85",
-        price: "3094", oldPrice: "4948", discount: "38%", rating: "3.2", link: "Mainfolder/product1/index.html"
+    {  /* Laptop Aspire 14 */
+        name: "Acer Aspire 14 Laptop",
+        image: "indexImg/Acer Aspire 14 Product Showcase.png",
+        price: "3094", oldPrice: "4948", discount: "38%", rating: "3.2", link: "Mainfolder/AlltypeLaptop/Aceralltype/Acer14/aspire14.html"
     },
     {
         name: "Remote Control Stunt Car 4WD 360 Degree",

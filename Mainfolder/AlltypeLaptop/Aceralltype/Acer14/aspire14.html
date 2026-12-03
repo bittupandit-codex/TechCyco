@@ -31,6 +31,11 @@ body {
     line-height: 1.6;
 }
 
+/* Slightly compact the entire page: header, images, text, buttons and sections */
+body {
+    zoom: 0.80;
+}
+
 a {
     text-decoration: none;
     color: inherit;
@@ -159,10 +164,46 @@ header {
     overflow: hidden;
 }
 
-.product-image img {
+ .product-image img {
     width: 95%;
     height: 95%;
     object-fit: contain;
+}
+
+/* PRODUCT IMAGE THUMBNAILS */
+.product-gallery {
+    width: 100%;
+}
+
+.thumbnail-list {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 14px;
+    flex-wrap: wrap;
+}
+
+.thumbnail-btn {
+    width: 82px;
+    height: 76px;
+    padding: 5px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    background: #fff;
+    cursor: pointer;
+    overflow: hidden;
+    transition: 0.2s;
+}
+
+.thumbnail-btn img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.thumbnail-btn:hover,
+.thumbnail-btn.active {
+    border-color: #d91212;
 }
 
 .product-info h1 {
@@ -703,6 +744,11 @@ footer {
         height: 280px;
     }
 
+    .thumbnail-btn {
+        width: 67px;
+        height: 64px;
+    }
+
     .product-info h1 {
         font-size: 24px;
     }
@@ -983,12 +1029,30 @@ footer {
 
     <!-- PRODUCT IMAGE -->
 
-    <div class="product-image">
+    <div class="product-gallery">
 
-        <img
-            src="../images/hush-puppies-shoes.jpg"
-            alt="Hush Puppies Formal Shoes"
-        >
+        <div class="product-image">
+            <img
+                id="mainProductImage"
+                src="/Mainfolder/AlltypeLaptop/Aceralltype/Acer14/Acer Aspire 14 Product Showcase.png"
+                alt="Acer Aspire 14 Laptop"
+            >
+        </div>
+
+        <div class="thumbnail-list" aria-label="More product images">
+            <button class="thumbnail-btn active" type="button" data-image="/Mainfolder/AlltypeLaptop/Aceralltype/Acer14/Acer Aspire 14 Product Showcase.png" aria-label="View product image 1">
+                <img src="/Mainfolder/AlltypeLaptop/Aceralltype/Acer14/Acer Aspire 14 Product Showcase.png" alt="Acer Aspire 14 view 1">
+            </button>
+            <button class="thumbnail-btn" type="button" data-image="/Mainfolder/AlltypeLaptop/Aceralltype/Acer14/Acer Aspire 14 Feature Showcase.png" aria-label="View product image 2">
+                <img src="/Mainfolder/AlltypeLaptop/Aceralltype/Acer14/Acer Aspire 14 Feature Showcase.png" alt="Acer Aspire 14 view 2">
+            </button>
+            <button class="thumbnail-btn" type="button" data-image="/Mainfolder/AlltypeLaptop/Aceralltype/Acer14/Empowered Creator Engine Laptop Ad.png" aria-label="View product image 3">
+                <img src="/Mainfolder/AlltypeLaptop/Aceralltype/Acer14/Empowered Creator Engine Laptop Ad.png" alt="Acer Aspire 14 view 3">
+            </button>
+            <button class="thumbnail-btn" type="button" data-image="/Mainfolder/AlltypeLaptop/Aceralltype/Acer14/Acer Immersive Workspace Laptop Banner.png" aria-label="View product image 4">
+                <img src="/Mainfolder/AlltypeLaptop/Aceralltype/Acer14/Acer Immersive Workspace Laptop Banner.png" alt="Acer Aspire 14 view 4">
+            </button>
+        </div>
 
     </div>
 
@@ -1089,7 +1153,7 @@ footer {
 
 <div class="buy-area">
      <a
-        href="YOUR_AMAZON_AFFILIATE_LINK"
+        href="https://dl.flipkart.com/s/ZRCmEAuuuN"
         target="_blank"
         rel="nofollow sponsored"
         class="buy-btn"
@@ -1588,6 +1652,26 @@ menuBtn.addEventListener("click", function(event) {
     menuBtn.innerHTML =
         menu.classList.contains("active") ? "✕" : "☰";
 
+});
+
+
+/* =========================
+   PRODUCT IMAGE THUMBNAILS
+========================= */
+
+const mainProductImage = document.getElementById("mainProductImage");
+const thumbnailButtons = document.querySelectorAll(".thumbnail-btn");
+
+thumbnailButtons.forEach(function(button) {
+    button.addEventListener("click", function() {
+        mainProductImage.src = this.dataset.image;
+
+        thumbnailButtons.forEach(function(item) {
+            item.classList.remove("active");
+        });
+
+        this.classList.add("active");
+    });
 });
 
 

@@ -42,12 +42,12 @@ body {
 }
 
 .brand-name {
-    color: #171717;
+    color:  #0092E3;
     font-size: 27px;
     font-weight: 800;
     letter-spacing: -.8px;
 }
-.brand-name span { color: #d71920; }
+.brand-name span { color:  #022B66; }
 
 .menu-btn {
     width: 38px;
