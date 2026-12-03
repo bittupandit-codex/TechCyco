@@ -1,187 +1,237 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f6f7f4">
-  <meta name="description"
-    content="Discover thoughtfully selected everyday tech at Techcyco. Shop smartwatches, earbuds, speakers and power banks.">
-  <title>techcyco.in</title>
-  <link rel="icon" type="image/jpeg" href="images/techcyco-favicon.jpeg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
-    rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RoopHub - Online Shopping Store</title>
+    <meta name="description" content="Shop quality products at great prices on RoopHub. Explore fashion, electronics, home essentials and more.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 
-<body data-page="home">
-  <header class="site-header">
-    <a class="brand" href="index.html" aria-label="Techcyco home"><img src="images/techcyco-logo.png"
-        alt="TechCyco"></a>
-    <nav class="main-nav" aria-label="Main navigation">
-      <a href="#products">Shop</a>
-      <a href="#about">About</a>
-      <a class="nav-cta" href="products/product1/index.html#order">Order now <span aria-hidden="true">↗</span></a>
-    </nav>
-  </header>
+<body>
 
-  <main>
-    <section class="hero">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="eyebrow-dot"></span> A little upgrade, every day</p>
-        <h1>Good tech.<br><span>Better everyday.</span></h1>
-        <p class="hero-description">Thoughtful tech essentials that fit your life, your style and your budget. Meet your
-          new everyday favourites.</p>
-        <div class="hero-actions">
-          <a class="button button-dark" href="#products">Explore products <span aria-hidden="true">↗</span></a>
-          <span class="hero-note">Designed for the way you live</span>
+<!-- HEADER -->
+<header class="header">
+    <a href="http://127.0.0.2:5500/index.html#" class="logo">
+        <span class="logo-icon">TC</span>
+        <span class="red">TECH</span><span class="black">CYCO</span>
+    </a>
+
+    <button class="menu-btn" id="menuBtn">
+        <i class="fas fa-bars"></i>
+    </button>
+</header>
+
+<!-- MOBILE MENU -->
+<nav class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Home</a>
+    <a href="#products">Shop Products</a>
+    <a href="#about">About Us</a>
+    <a href="#partners">Affiliate Partners</a>
+    <a href="#footer">Contact</a>
+</nav>
+
+<!-- MOVING BANNER -->
+<section class="banner-section">
+
+    <div class="banner-slider" id="bannerSlider">
+
+        <div class="banner-slide active">
+            <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=85" alt="Home Collection">
+            <div class="banner-content">
+                <span>WELCOME TO ROOPHUB</span>
+                <h1>Everything For Your Perfect Home</h1>
+                <p>Discover quality products at amazing prices.</p>
+                <a href="#products">SHOP NOW</a>
+            </div>
         </div>
-        <div class="hero-proof"><span class="proof-stars" aria-label="5 out of 5 stars">★★★★★</span><span>Little things.
-            Big upgrades.</span></div>
-      </div>
 
-      <figure class="hero-art">
-        <img src="images/indexImge/imagewatch.png" alt="Nova smartwatch">
-        <figcaption class="hero-product-tag">
-          <span><strong>Meet Nova</strong><small>Your day, in sync.</small></span>
-          <a href="products/product1/index.html" aria-label="Shop Nova smartwatch">↗</a>
-        </figcaption>
-      </figure>
-      <div class="hero-index"><span>01</span><span class="index-line"></span><span>04</span></div>
-    </section>
-
-    <section class="trust-strip" aria-label="Shopping benefits">
-      <span><i>✳</i> Curated for everyday</span><span><i>↗</i> Easy WhatsApp ordering</span><span><i>♡</i> Tech you’ll
-        love to use</span>
-    </section>
-
-    <section class="products-section section-wrap" id="products">
-      <div class="section-heading">
-        <div>
-          <p class="eyebrow">THE EVERYDAY EDIT</p>
-          <h2>Small upgrades.<br><span>Big good energy.</span></h2>
+        <div class="banner-slide">
+            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1400&q=85" alt="Fashion Collection">
+            <div class="banner-content">
+                <span>NEW COLLECTION</span>
+                <h1>Upgrade Your Everyday Style</h1>
+                <p>Find products that match your lifestyle.</p>
+                <a href="#products">EXPLORE NOW</a>
+            </div>
         </div>
-        <p>Four feel-good finds to make your everyday a little more effortless.</p>
-      </div>
-      <div class="product-grid">
-        <article class="product-card card-lilac">
-          <a class="card-image" href="products/product1/index.html" aria-label="View Nova smartwatch"><span
-              class="card-number">01 / WEARABLES</span><img src="images/firstglasses.jpeg" alt="Nova smartwatch"></a>
-          <div class="card-content">
-            <div>
-              <h3>Nova Smartwatch</h3>
-              <p>Your day, in sync.</p>
-            </div><strong class="price">₹2,499</strong>
-          </div>
-          <div class="card-bottom"><span class="card-rating">★★★★★ <small>Everyday favourite</small></span><a
-              class="card-link" href="products/product1/index.html" aria-label="Shop Nova Smartwatch">↗</a></div>
-        </article>
-        <article class="product-card card-peach">
-          <a class="card-image" href="products/product2/index.html" aria-label="View Pulse wireless earbuds"><span
-              class="card-number">02 / AUDIO</span><img src="images/sunglassespsun106(2).jpeg"
-              alt="Pulse wireless earbuds"></a>
-          <div class="card-content">
-            <div>
-              <h3>Pulse Earbuds</h3>
-              <p>Your soundtrack, untangled.</p>
-            </div><strong class="price">₹1,799</strong>
-          </div>
-          <div class="card-bottom"><span class="card-rating">★★★★★ <small>Sound on, world off</small></span><a
-              class="card-link" href="products/product2/index.html" aria-label="Shop Pulse Earbuds">↗</a></div>
-        </article>
-        <article class="product-card card-mint">
-          <a class="card-image" href="products/product3/index.html" aria-label="View Boom portable speaker"><span
-              class="card-number">03 / SOUND</span><img src="images/sunglassespsun106(3).jpeg"
-              alt="Boom portable speaker"></a>
-          <div class="card-content">
-            <div>
-              <h3>Boom Speaker</h3>
-              <p>Bring your own atmosphere.</p>
-            </div><strong class="price">₹2,999</strong>
-          </div>
-          <div class="card-bottom"><span class="card-rating">★★★★★ <small>Good times, amplified</small></span><a
-              class="card-link" href="products/product3/index.html" aria-label="Shop Boom Speaker">↗</a></div>
-        </article>
-        <article class="product-card card-blue">
-          <a class="card-image" href="products/product4/index.html" aria-label="View Volt power bank"><span
-              class="card-number">04 / POWER</span><img src="images/sunglassespsun106(4).jpeg"
-              alt="Volt power bank"></a>
-          <div class="card-content">
-            <div>
-              <h3>Volt Power Bank</h3>
-              <p>Stay out. Stay charged.</p>
-            </div><strong class="price">₹1,499</strong>
-          </div>
-          <div class="card-bottom"><span class="card-rating">★★★★★ <small>Ready when you are</small></span><a
-              class="card-link" href="products/product4/index.html" aria-label="Shop Volt Power Bank">↗</a></div>
-        </article>
-      </div>
-    </section>
 
-  </main>
+        <div class="banner-slide">
+            <img src="https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&w=1400&q=85" alt="Electronics">
+            <div class="banner-content">
+                <span>SMART SHOPPING</span>
+                <h1>Discover Amazing Gadgets</h1>
+                <p>Explore useful technology and electronics.</p>
+                <a href="#products">VIEW PRODUCTS</a>
+            </div>
+        </div>
 
-  <section class="affiliate-strip" aria-label="Affiliate partners">
-    <p>Techcyco is affiliated with</p>
-    <div class="affiliate-marquee">
-      <div class="affiliate-track">
-        <span class="affiliate-logo-group">
-          <img src="images/affiliated_amazon.jpeg" alt="Amazon">
-          <img src="images/affiliated_fliptkard.jpeg" alt="Flipkart">
-          <img src="images/affiliated_meesho.jpeg" alt="Meesho">
-          <img src="images/affiliated_mytra.jpeg" alt="Myntra">
-        </span>
-        <span class="affiliate-logo-group" aria-hidden="true">
-          <img src="images/affiliated_amazon.jpeg" alt="">
-          <img src="images/affiliated_fliptkard.jpeg" alt="">
-          <img src="images/affiliated_meesho.jpeg" alt="">
-          <img src="images/affiliated_mytra.jpeg" alt="">
-        </span>
-      </div>
     </div>
-  </section>
 
-  <footer class="site-footer">
-    <div class="footer-main">
-      <section class="footer-about" id="about">
-        <a class="brand" href="index.html" aria-label="Techcyco home"><img src="images/techcyco-logo.png"
-            alt="TechCyco"></a>
-        <h2>Smart Shopping.<br>Better Choices.</h2>
-        <p>Discover watches, belts, jewellery, sunglasses and other thoughtful everyday finds.</p>
-      </section>
-      <nav class="footer-column" aria-label="Quick Links">
-        <h2>Quick Links</h2>
-        <a href="index.html">Home</a><a href="#products">All Products</a><a href="pages/about-us/index.html">About
-          Us</a>
-        <a href="pages/contact-us/index.html">Contact Us</a>
-      </nav>
-      <nav class="footer-column" aria-label="Customer Care">
-        <h2>Customer Care</h2>
-        <a href="pages/faq/index.html">FAQ</a>
-        <a href="pages/shipping-policy/index.html">Shipping Policy</a>
-        <a href="pages/return-refund/index.html">Return &amp; Refund</a>
-        <a href="pages/order-support/index.html">Order Support</a>
-      </nav>
-      <nav class="footer-column" aria-label="Legal">
-        <h2>Legal</h2>
-        <a href="pages/privacy-policy/index.html">Privacy Policy</a>
-        <a href="pages/terms-and-conditions/index.html">Terms &amp; Conditions</a>
-        <a href="pages/disclaimer/index.html">Disclaimer</a>
-        <a href="pages/affiliate-disclosure/index.html">Affiliate Disclosure</a>
-      </nav>
-      <nav class="footer-column" aria-label="Follow Us">
-        <h2>Follow Us</h2>
-        <a href="https://www.instagram.com/techc_yco/" target="_blank" rel="noopener noreferrer">Instagram</a>
-        <a href="https://www.facebook.com/profile.php?id=61595707210896" target="_blank"
-          rel="noopener noreferrer">Facebook</a>
-        <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">YouTube</a>
-        <a href="https://wa.me/918271734883" target="_blank" rel="noopener noreferrer">WhatsApp</a>
-      </nav>
+    <button class="banner-arrow prev" id="prevBanner">
+        <i class="fas fa-chevron-left"></i>
+    </button>
+
+    <button class="banner-arrow next" id="nextBanner">
+        <i class="fas fa-chevron-right"></i>
+    </button>
+
+    <div class="banner-dots" id="bannerDots"></div>
+
+</section>
+
+<!-- SEARCH BAR -->
+<section class="search-section">
+    <div class="search-box">
+        <i class="fas fa-search"></i>
+        <input type="text" id="searchInput" placeholder="Search best product...">
+        <button id="searchBtn">
+            <i class="fas fa-search"></i>
+        </button>
     </div>
-  </footer>
-  <script src="js/script.js"></script>
+</section>
+
+<!-- MOVING OFFER TEXT -->
+<div class="offer-bar">
+    <div class="offer-track">
+        <span>Welcome to RoopHub! Get Amazing Deals on Your Favourite Products</span>
+        <span>Discover Great Products at Great Prices!</span>
+        <span>Shop Smart. Shop Better. Shop RoopHub!</span>
+        <span>Welcome to RoopHub! Get Amazing Deals on Your Favourite Products</span>
+    </div>
+</div>
+
+<!-- PRODUCTS -->
+<section class="products-section" id="products">
+
+    <div class="section-heading">
+        <h2>Explore Our Products</h2>
+        <p>Discover products selected for your everyday needs.</p>
+    </div>
+
+    <div class="product-grid" id="productGrid">
+
+        <!-- Products JavaScript se load honge -->
+
+    </div>
+
+    <p class="no-results" id="noResults">
+        No products found. Try another search.
+    </p>
+
+</section>
+
+<!-- AFFILIATE PARTNERS -->
+<section class="partners-section" id="partners">
+
+    <h2>Shop with our e-commerce affiliate partners</h2>
+
+    <p>
+        RoopHub is affiliated with Amazon, Meesho, Flipkart,
+        Myntra, and ClickBank. We may earn a commission when
+        you shop through our links, at no extra cost to you.
+    </p>
+
+    <div class="partner-slider">
+        <div class="partner-track">
+
+            <div class="partner-logo">amazon</div>
+            <div class="partner-logo myntra">Myntra</div>
+            <div class="partner-logo">CLICKBANK</div>
+            <div class="partner-logo flipkart">Flipkart</div>
+            <div class="partner-logo meesho">Meesho</div>
+
+            <div class="partner-logo">amazon</div>
+            <div class="partner-logo myntra">Myntra</div>
+            <div class="partner-logo">CLICKBANK</div>
+            <div class="partner-logo flipkart">Flipkart</div>
+            <div class="partner-logo meesho">Meesho</div>
+
+        </div>
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+<section class="about-section" id="about">
+
+    <div class="about-logo">
+       <span class="logo-icon">TC</span>
+        <span class="red">TECH</span><span class="black">CYCO</span>
+    </div>
+
+    <p>
+        RoopHub is a trusted online marketplace offering quality
+        products through affiliate partnerships and e-commerce.
+        Our mission is to provide authentic products, competitive
+        prices, and a reliable shopping experience across
+        multiple categories.
+    </p>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="footer" id="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-column">
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="affiliate-disclosure.html">Affiliate Disclosure</a>
+            <a href="privacy-policy.html">Privacy Policy</a>
+            <a href="terms.html">Terms of Service</a>
+            <a href="disclaimer.html">Disclaimer</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>Customer Service</h3>
+            <a href="faq.html">FAQ</a>
+            <a href="terms.html">Terms of Service</a>
+            <a href="contact.html">Contact</a>
+            <a href="returns.html">Returns</a>
+            <a href="important-info.html">Important Info.</a>
+        </div>
+
+    </div>
+
+    <div class="social-section">
+        <h3>Connect With Us</h3>
+
+        <div class="social-icons">
+
+            <a href="#" class="facebook">
+                <i class="fab fa-facebook-f"></i>
+            </a>
+
+            <a href="#" class="whatsapp">
+                <i class="fab fa-whatsapp"></i>
+            </a>
+
+            <a href="#" class="twitter">
+                <i class="fab fa-twitter"></i>
+            </a>
+
+            <a href="#" class="youtube">
+                <i class="fab fa-youtube"></i>
+            </a>
+
+            <a href="#" class="telegram">
+                <i class="fab fa-telegram-plane"></i>
+            </a>
+
+        </div>
+    </div>
+
+    <div class="copyright">
+        © 2026 TechCyco. All rights reserved.
+    </div>
+
+</footer>
+
+<script src="script.js"></script>
+
 </body>
-
 </html>

@@ -1,5 +1,0 @@
-.product-page{--accent:#e7e3ef}
-.product-visual{background:#e7e3ef}
-.product-page .product-visual{height:auto;aspect-ratio:4/3;border-radius:12px;touch-action:pan-y}
-.product-page .product-visual:before,.product-page .product-visual:after{display:none}
-.product-page .product-visual [data-gallery-main]{width:100%;height:100%;object-fit:contain;mix-blend-mode:normal}

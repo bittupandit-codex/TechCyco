@@ -1,0 +1,1659 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Hush Puppies Shoes | ROOPHUB</title>
+
+<style>
+
+/* =========================
+   GLOBAL
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #fff;
+    color: #292f32;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: 95%;
+    max-width: 1400px;
+    margin: auto;
+}
+
+
+/* =========================
+   HEADER AND LOGO
+========================= */
+
+header {
+    background: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+}
+
+.navbar {
+    min-height: 78px;
+    padding: 8px 22px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Logo + Brand */
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.brand img {
+    width: 43px;
+    height: 43px;
+    object-fit: contain;
+}
+
+.logo {
+    font-size: 43px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    line-height: 1;
+}
+
+.logo span {
+    color: #022B66;
+}
+
+.logo strong {
+    color: #0092E3;
+}
+
+/* Hamburger */
+
+.menu-btn {
+    width: 52px;
+    height: 52px;
+    border: none;
+    border-radius: 14px;
+    background: #d91212;
+    color: white;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.menu {
+    display: none;
+    position: absolute;
+    right: 20px;
+    top: 100%;
+    width: 220px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.14);
+    overflow: hidden;
+}
+
+.menu.active {
+    display: block;
+}
+
+.menu a {
+    display: block;
+    padding: 12px 18px;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    color: #d91212;
+    background: #fff0f0;
+}
+
+
+/* =========================
+   PRODUCT SECTION
+========================= */
+
+.product-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 38px;
+    padding: 38px 12px;
+    align-items: start;
+}
+
+.product-image {
+    height: 420px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #fff;
+    border-radius: 14px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.06);
+    overflow: hidden;
+}
+
+.product-image img {
+    width: 95%;
+    height: 95%;
+    object-fit: contain;
+}
+
+.product-info h1 {
+    font-size: 30px;
+    line-height: 1.45;
+    margin-bottom: 20px;
+}
+
+.price {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    margin-bottom: 23px;
+}
+
+.current-price {
+    color: #25c56b;
+    font-size: 31px;
+    font-weight: bold;
+}
+
+.old-price {
+    color: #d9483b;
+    font-size: 21px;
+    font-weight: bold;
+    text-decoration: line-through;
+}
+
+
+/* =========================
+   SIZE SELECTION
+========================= */
+
+.size-title {
+    font-size: 17px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.size-options {
+    display: flex;
+    gap: 9px;
+    flex-wrap: wrap;
+    margin-bottom: 25px;
+}
+
+.size-btn {
+    width: 62px;
+    height: 68px;
+    border: 2px solid #ddd;
+    background: #fff;
+    border-radius: 9px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.size-btn:hover {
+    border-color: #d91212;
+}
+
+.size-btn.active {
+    background: #ff696e;
+    color: white;
+    border-color: #ff696e;
+}
+
+
+/* =========================
+   PRODUCT DETAILS
+========================= */
+
+.product-details h2 {
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.product-details p {
+    font-size: 15px;
+    color: #68757b;
+    margin-bottom: 8px;
+}
+
+
+/* =========================
+   BUY BUTTON
+========================= */
+
+.buy-area {
+    text-align: center;
+    padding: 20px;
+}
+
+.buy-btn {
+    display: inline-block;
+    background: #ff9900;
+    color: white;
+    padding: 14px 34px;
+    border-radius: 40px;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.buy-btn:hover {
+    background: #e68a00;
+    transform: translateY(-2px);
+}
+
+
+/* =========================
+   SOCIAL BUTTONS
+========================= */
+
+.social {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    margin: 18px 0 48px;
+}
+
+.social a {
+    width: 43px;
+    height: 43px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.facebook { background: #1877f2; }
+.twitter { background: #1da1f2; }
+.whatsapp { background: #25d366; }
+.email { background: #e74c3c; }
+
+
+/* =========================
+   ABOUT PRODUCT
+========================= */
+
+.about-product {
+    padding: 25px 20px 45px;
+}
+
+.section-title {
+    font-size: 30px;
+    margin-bottom: 23px;
+}
+
+.about-product p {
+    font-size: 16px;
+    color: #68757b;
+    line-height: 1.85;
+    margin-bottom: 17px;
+}
+
+
+/* =========================
+   RELATED PRODUCTS
+   TWO PRODUCTS EVERY ROW
+========================= */
+
+.related-section {
+    background: #f7f9fc;
+    padding: 42px 12px;
+    text-align: center;
+}
+
+.related-section h2 {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.related-subtitle {
+    color: #718087;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+.product-grid {
+    display: grid;
+
+    /* Two products in every row */
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 22px;
+    text-align: left;
+}
+
+.related-card {
+    min-width: 0;
+    background: white;
+    border: 1px solid #e5e5e5;
+    border-radius: 13px;
+    padding: 14px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+    overflow: hidden;
+}
+
+.related-card img {
+    width: 100%;
+    height: 185px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.related-card h3 {
+    font-size: 16px;
+    line-height: 1.45;
+    margin-bottom: 9px;
+}
+
+.rating {
+    color: #e32424;
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.rating span {
+    color: #1744c7;
+    font-size: 14px;
+}
+
+.related-price {
+    font-size: 19px;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+.related-price del {
+    color: #d91212;
+    font-size: 14px;
+    margin-left: 5px;
+}
+
+.related-price small {
+    color: #229b36;
+    font-size: 13px;
+    margin-left: 5px;
+}
+
+.view-btn {
+    display: inline-block;
+    background: #d91212;
+    color: white;
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.view-btn:hover {
+    background: #a90000;
+}
+
+
+/* =========================
+   AFFILIATE PARTNERS
+   CONTINUOUS CIRCULAR SLIDER
+========================= */
+
+.partners {
+    padding: 38px 0 40px;
+    text-align: center;
+    overflow: hidden;
+}
+
+.partners h3 {
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.partners p {
+    max-width: 1050px;
+    margin: 0 auto 28px;
+    padding: 0 15px;
+    font-size: 15px;
+    color: #68757b;
+}
+
+/* Slider viewport */
+
+.partner-slider {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+    padding: 8px 0 15px;
+
+    /* Smooth edges */
+    -webkit-mask-image: linear-gradient(
+        to right,
+        transparent,
+        black 5%,
+        black 95%,
+        transparent
+    );
+
+    mask-image: linear-gradient(
+        to right,
+        transparent,
+        black 5%,
+        black 95%,
+        transparent
+    );
+}
+
+/* Moving track */
+
+.partner-track {
+    display: flex;
+    width: max-content;
+    gap: 22px;
+    animation: partnerMove 28s linear infinite;
+}
+
+/* Circular logo */
+
+.partner-circle {
+    flex: 0 0 105px;
+    width: 105px;
+    height: 105px;
+    border-radius: 50%;
+    background: white;
+    border: 1px solid #e7e7e7;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.07);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 15px;
+    transition: 0.3s;
+}
+
+.partner-circle img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.partner-circle:hover {
+    transform: scale(1.06);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.13);
+}
+
+/* Continuous animation */
+
+@keyframes partnerMove {
+
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+
+}
+
+/* Pause when mouse is over slider */
+
+.partner-slider:hover .partner-track {
+    animation-play-state: paused;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background: linear-gradient(
+        110deg,
+        #fff0ef,
+        #f8f9fb
+    );
+
+    border-top: 4px solid #d91212;
+    padding: 42px 12px 20px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    gap: 28px;
+}
+
+.footer-brand {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 17px;
+}
+
+.footer-brand img {
+    width: 39px;
+    height: 39px;
+    object-fit: contain;
+}
+
+.footer-logo {
+    font-size: 35px;
+    font-weight: 900;
+    line-height: 1;
+}
+
+.footer-logo span {
+    color: #022B66;
+}
+
+.footer-logo strong {
+    color: #0092E3;
+}
+
+.footer-col h3 {
+    font-size: 19px;
+    display: inline-block;
+    border-bottom: 3px solid #d91212;
+    padding-bottom: 7px;
+    margin-bottom: 20px;
+}
+
+.footer-col p {
+    color: #68757b;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col ul li {
+    margin-bottom: 13px;
+    font-size: 14px;
+    color: #68757b;
+}
+
+.footer-col ul li a:hover {
+    color: #d91212;
+}
+
+.footer-social {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.footer-social a {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: #1877f2;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 17px;
+}
+
+.footer-social a:nth-child(2) { background: #25d366; }
+.footer-social a:nth-child(3) { background: #1da1f2; }
+.footer-social a:nth-child(4) { background: #ff0000; }
+.footer-social a:nth-child(5) { background: #0088cc; }
+
+.copyright {
+    text-align: center;
+    border-top: 1px solid #ddd;
+    margin-top: 32px;
+    padding-top: 17px;
+    font-size: 13px;
+    color: #68757b;
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media(max-width: 1000px) {
+
+    .product-info h1 {
+        font-size: 26px;
+    }
+
+    .product-image {
+        height: 350px;
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width: 700px) {
+
+    .navbar {
+        min-height: 68px;
+        padding: 7px 12px;
+    }
+
+    .brand {
+        gap: 7px;
+    }
+
+    .brand img {
+        width: 34px;
+        height: 34px;
+    }
+
+    .logo {
+        font-size: 31px;
+    }
+
+    .menu-btn {
+        width: 44px;
+        height: 44px;
+        font-size: 22px;
+    }
+
+    .product-section {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 20px 8px;
+    }
+
+    .product-image {
+        height: 280px;
+    }
+
+    .product-info h1 {
+        font-size: 24px;
+    }
+
+    .current-price {
+        font-size: 27px;
+    }
+
+    .old-price {
+        font-size: 18px;
+    }
+
+    .size-btn {
+        width: 53px;
+        height: 60px;
+        font-size: 14px;
+    }
+
+    .product-details h2 {
+        font-size: 19px;
+    }
+
+    .product-details p {
+        font-size: 14px;
+    }
+
+    .buy-btn {
+        font-size: 16px;
+        padding: 12px 27px;
+    }
+
+    .social a {
+        width: 38px;
+        height: 38px;
+        font-size: 16px;
+    }
+
+    .about-product {
+        padding: 20px 10px 35px;
+    }
+
+    .section-title {
+        font-size: 25px;
+    }
+
+    .about-product p {
+        font-size: 14px;
+    }
+
+    /* Two products even on mobile */
+
+    .related-section {
+        padding: 32px 8px;
+    }
+
+    .related-section h2 {
+        font-size: 25px;
+    }
+
+    .related-subtitle {
+        font-size: 14px;
+        margin-bottom: 22px;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .related-card {
+        padding: 9px;
+        border-radius: 10px;
+    }
+
+    .related-card img {
+        height: 125px;
+    }
+
+    .related-card h3 {
+        font-size: 13px;
+        line-height: 1.4;
+    }
+
+    .rating {
+        font-size: 13px;
+    }
+
+    .rating span {
+        font-size: 12px;
+    }
+
+    .related-price {
+        font-size: 15px;
+        margin-bottom: 12px;
+    }
+
+    .related-price del {
+        font-size: 11px;
+        margin-left: 2px;
+    }
+
+    .related-price small {
+        font-size: 11px;
+        margin-left: 2px;
+    }
+
+    .view-btn {
+        font-size: 12px;
+        padding: 8px 10px;
+    }
+
+    /* Partner slider on mobile */
+
+    .partners {
+        padding: 30px 0;
+    }
+
+    .partners h3 {
+        font-size: 18px;
+    }
+
+    .partners p {
+        font-size: 13px;
+        margin-bottom: 20px;
+    }
+
+    .partner-track {
+        gap: 15px;
+        animation-duration: 23s;
+    }
+
+    .partner-circle {
+        flex-basis: 80px;
+        width: 80px;
+        height: 80px;
+        padding: 12px;
+    }
+
+    /* Footer */
+
+    footer {
+        padding: 32px 12px 18px;
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px 15px;
+    }
+
+    .footer-logo {
+        font-size: 27px;
+    }
+
+    .footer-brand img {
+        width: 30px;
+        height: 30px;
+    }
+
+    .footer-col h3 {
+        font-size: 16px;
+        margin-bottom: 14px;
+    }
+
+    .footer-col p,
+    .footer-col ul li {
+        font-size: 12px;
+    }
+
+    .footer-social {
+        gap: 7px;
+    }
+
+    .footer-social a {
+        width: 34px;
+        height: 34px;
+        font-size: 14px;
+    }
+
+    .copyright {
+        font-size: 12px;
+    }
+
+}
+
+
+/* Very small phones */
+
+@media(max-width: 360px) {
+
+    .logo {
+        font-size: 27px;
+    }
+
+    .brand img {
+        width: 30px;
+        height: 30px;
+    }
+
+    .related-card img {
+        height: 105px;
+    }
+
+    .related-card h3 {
+        font-size: 12px;
+    }
+
+    .related-price {
+        font-size: 13px;
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- =========================
+     HEADER
+========================= -->
+
+<header>
+
+    <div class="navbar">
+
+        <a href="/" class="brand">
+
+            <!-- YOUR ROOPHUB LOGO -->
+
+            <img
+                src="/Index-images/techcycofavicon.jpeg"
+                alt="Techcyco Logo"
+            >
+
+            <div class="logo">
+                <span>Tech</span><strong>Cyco</strong>
+            </div>
+
+        </a>
+
+
+        <button class="menu-btn" id="menuBtn">
+            ☰
+        </button>
+
+
+        <nav class="menu" id="menu">
+
+            <a href="/">Home</a>
+
+            <a href="/About">About Us</a>
+
+            <a href="#related">Products</a>
+
+            <a href="#partners">Affiliate Partners</a>
+
+            <a href="/Contact">Contact Us</a>
+
+        </nav>
+
+    </div>
+
+</header>
+
+
+
+<!-- =========================
+     PRODUCT INFORMATION
+========================= -->
+
+<main class="container">
+
+<section class="product-section">
+
+
+    <!-- PRODUCT IMAGE -->
+
+    <div class="product-image">
+
+        <img
+            src="../images/hush-puppies-shoes.jpg"
+            alt="Hush Puppies Formal Shoes"
+        >
+
+    </div>
+
+
+    <!-- PRODUCT DETAILS -->
+
+    <div class="product-info">
+
+        <h1>
+            Hush Puppies Men's Classic
+            Leather Office Formal Shoes
+        </h1>
+
+
+        <div class="price">
+
+            <span class="current-price">
+                ₹1,884
+            </span>
+
+            <span class="old-price">
+                ₹3,299
+            </span>
+
+        </div>
+
+
+        <!-- SIZE -->
+
+        <p class="size-title">
+            Size: UK <span id="selectedSize">6</span>
+        </p>
+
+
+        <div class="size-options">
+
+            <button class="size-btn active" data-size="6">
+                UK<br>6
+            </button>
+
+            <button class="size-btn" data-size="7">
+                UK<br>7
+            </button>
+
+            <button class="size-btn" data-size="8">
+                UK<br>8
+            </button>
+
+            <button class="size-btn" data-size="9">
+                UK<br>9
+            </button>
+
+            <button class="size-btn" data-size="10">
+                UK<br>10
+            </button>
+
+            <button class="size-btn" data-size="11">
+                UK<br>11
+            </button>
+
+            <button class="size-btn" data-size="12">
+                UK<br>12
+            </button>
+
+            <button class="size-btn" data-size="13">
+                UK<br>13
+            </button>
+
+        </div>
+
+
+        <!-- DETAILS -->
+
+        <div class="product-details">
+
+            <h2>Product Details:</h2>
+
+            <p>• <b>Brand:</b> Hush Puppies</p>
+
+            <p>• <b>Material:</b> Soft & Durable Leather</p>
+
+            <p>• <b>Closure:</b> Easy Lace-Up Fit</p>
+
+            <p>• <b>Colour:</b> Black</p>
+
+            <p>• <b>Style:</b> Classic Formal Shoes</p>
+
+            <p>• <b>Occasion:</b> Office, Business & Wedding</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- BUY BUTTON -->
+
+<div class="buy-area">
+     <a
+        href="YOUR_AMAZON_AFFILIATE_LINK"
+        target="_blank"
+        rel="nofollow sponsored"
+        class="buy-btn"
+    >
+        🛒 Buy from Flipkard
+    </a> <br>
+
+</div>
+
+
+<!-- SOCIAL SHARING -->
+
+<div class="social">
+
+    <a
+        href="https://www.facebook.com/"
+        target="_blank"
+        class="facebook"
+        aria-label="Facebook"
+    >f</a>
+
+    <a
+        href="https://twitter.com/intent/tweet?url=https://roophub.in/Shopping/HushPuppiesShoes"
+        target="_blank"
+        class="twitter"
+        aria-label="Twitter"
+    >♥</a>
+
+    <a
+        href="https://wa.me/?text=https://roophub.in/Shopping/HushPuppiesShoes"
+        target="_blank"
+        class="whatsapp"
+        aria-label="WhatsApp"
+    >✆</a>
+
+    <a
+        href="mailto:?subject=Check this product&body=https://roophub.in/Shopping/HushPuppiesShoes"
+        class="email"
+        aria-label="Email"
+    >✉</a>
+
+</div>
+
+
+<!-- ABOUT PRODUCT -->
+
+<section class="about-product" id="about">
+
+    <h2 class="section-title">
+        About This Product
+    </h2>
+
+    <p>
+        • Made with premium leather that gives these shoes
+        a classy and professional look. The smooth finish
+        adds elegance while the strong material ensures
+        long-lasting durability. These formal shoes are
+        perfect for everyday office wear, business meetings,
+        weddings, and special occasions. They are designed
+        to keep you looking smart and confident wherever you go.
+    </p>
+
+    <p>
+        • These shoes are designed for comfort throughout
+        the day. The soft inner lining and lightweight
+        EVA/TPU sole provide cushioning and support.
+        The lace-up design offers a secure and adjustable fit.
+    </p>
+
+    <p>
+        • Their classic black design makes them easy to
+        pair with formal trousers, office outfits and
+        traditional wear. A versatile choice for different
+        occasions.
+    </p>
+
+</section>
+
+</main>
+
+
+
+<!-- =========================
+     RELATED PRODUCTS
+========================= -->
+
+<section class="related-section" id="related">
+
+    <h2>You Might Like</h2>
+
+    <p class="related-subtitle">
+        Based on your interests
+    </p>
+
+
+    <div class="container">
+
+        <div class="product-grid">
+
+
+            <!-- PRODUCT 1 -->
+
+            <div class="related-card">
+
+                <img
+                    src="../images/watch-1.jpg"
+                    alt="OLEVS Men's Watch"
+                >
+
+                <h3>
+                    OLEVS Original Men's Quartz Chronograph
+                    Wrist Watch – Luxury Stainless Steel
+                    Analog Dress Watch
+                </h3>
+
+                <div class="rating">
+                    ★ ★ ★ ★ ☆ <span>(4.9)</span>
+                </div>
+
+                <div class="related-price">
+                    ₹3,040
+                    <del>₹3,999</del>
+                    <small>-22%</small>
+                </div>
+
+                <a href="#" class="view-btn">
+                    View Product
+                </a>
+
+            </div>
+
+
+            <!-- PRODUCT 2 -->
+
+            <div class="related-card">
+
+                <img
+                    src="../images/watch-2.jpg"
+                    alt="Stainless Steel Watch"
+                >
+
+                <h3>
+                    Stylish Stainless Steel Men's Watch
+                    for Everyday Use
+                </h3>
+
+                <div class="rating">
+                    ★ ★ ★ ★ ☆ <span>(4.9)</span>
+                </div>
+
+                <div class="related-price">
+                    ₹3,040
+                    <del>₹3,999</del>
+                    <small>-22%</small>
+                </div>
+
+                <a href="#" class="view-btn">
+                    View Product
+                </a>
+
+            </div>
+
+
+            <!-- PRODUCT 3 -->
+
+            <div class="related-card">
+
+                <img
+                    src="../images/product-3.jpg"
+                    alt="Fashion Product"
+                >
+
+                <h3>
+                    Premium Fashion Product
+                    for Everyday Style
+                </h3>
+
+                <div class="rating">
+                    ★ ★ ★ ★ ☆ <span>(4.8)</span>
+                </div>
+
+                <div class="related-price">
+                    ₹1,499
+                    <del>₹1,999</del>
+                    <small>-25%</small>
+                </div>
+
+                <a href="#" class="view-btn">
+                    View Product
+                </a>
+
+            </div>
+
+
+            <!-- PRODUCT 4 -->
+
+            <div class="related-card">
+
+                <img
+                    src="../images/product-4.jpg"
+                    alt="Lifestyle Product"
+                >
+
+                <h3>
+                    Premium Lifestyle Product
+                    with Modern Design
+                </h3>
+
+                <div class="rating">
+                    ★ ★ ★ ★ ☆ <span>(4.7)</span>
+                </div>
+
+                <div class="related-price">
+                    ₹1,899
+                    <del>₹2,499</del>
+                    <small>-24%</small>
+                </div>
+
+                <a href="#" class="view-btn">
+                    View Product
+                </a>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================
+     AFFILIATE PARTNERS
+========================= -->
+
+<section class="partners" id="partners">
+
+    <h3>
+        Shop with our e-commerce affiliate partners
+    </h3>
+
+    <p>
+        RoopHub is affiliated with Amazon, Meesho,
+        Flipkart, Myntra, and ClickBank. We may earn
+        a commission when you shop through our links,
+        at no extra cost to you.
+    </p>
+
+
+    <!-- CONTINUOUS SLIDER -->
+
+    <div class="partner-slider">
+
+        <div class="partner-track">
+
+
+            <!-- FIRST SET -->
+
+            <div class="partner-circle">
+                <img src="../images/flipkart-logo.png"
+                     alt="Flipkart">
+            </div>
+
+            <div class="partner-circle">
+                <img src="../images/myntra-logo.png"
+                     alt="Myntra">
+            </div>
+
+            <div class="partner-circle">
+                <img src="../images/clickbank-logo.png"
+                     alt="ClickBank">
+            </div>
+
+            <div class="partner-circle">
+                <img src="../images/amazon-logo.png"
+                     alt="Amazon">
+            </div>
+
+            <div class="partner-circle">
+                <img src="../images/meesho-logo.png"
+                     alt="Meesho">
+            </div>
+
+            <div class="partner-circle">
+                <img src="../images/flipkart-logo.png"
+                     alt="Flipkart">
+            </div>
+
+            <div class="partner-circle">
+                <img src="../images/myntra-logo.png"
+                     alt="Myntra">
+            </div>
+
+
+            <!-- DUPLICATE SET FOR SEAMLESS LOOP -->
+
+            <div class="partner-circle">
+                <img src="../images/flipkart-logo.png"
+                     alt="Flipkart">
+            </div>
+
+            <div class="partner-circle">
+                <img src="../images/myntra-logo.png"
+                     alt="Myntra">
+            </div>
+
+            <div class="partner-circle">
+                <img src="../images/clickbank-logo.png"
+                     alt="ClickBank">
+            </div>
+
+            <div class="partner-circle">
+                <img src="../images/amazon-logo.png"
+                     alt="Amazon">
+            </div>
+
+            <div class="partner-circle">
+                <img src="../images/meesho-logo.png"
+                     alt="Meesho">
+            </div>
+
+            <div class="partner-circle">
+                <img src="../images/flipkart-logo.png"
+                     alt="Flipkart">
+            </div>
+
+            <div class="partner-circle">
+                <img src="../images/myntra-logo.png"
+                     alt="Myntra">
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer id="footer">
+
+    <div class="container">
+
+        <div class="footer-grid">
+
+
+            <!-- BRAND -->
+
+            <div class="footer-col">
+
+                <div class="footer-brand">
+
+                    <img
+                        src="/Index-images/techcycofavicon.jpeg"
+                        alt="TechCyco Logo"
+                    >
+
+                    <div class="footer-logo">
+                        <span>Tech</span><strong>Cyco</strong>
+                    </div>
+
+                </div>
+
+                <p>
+                    TechCyco is a trusted online marketplace
+                    offering quality products through affiliate
+                    partnerships and e-commerce. Our mission
+                    is to provide authentic products,
+                    competitive prices, and a reliable
+                    shopping experience across multiple categories.
+                </p>
+
+            </div>
+
+
+            <!-- QUICK LINKS -->
+
+            <div class="footer-col">
+
+                <h3>Quick Links</h3>
+
+                <ul>
+
+                    <li><a href="/">Home</a></li>
+
+                    <li><a href="/About">About</a></li>
+
+                    <li>
+                        <a href="/AffiliateDisclosure">
+                            Affiliate Disclosure
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="/PrivacyPolicy">
+                            Privacy Policy
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- CUSTOMER SERVICE -->
+
+            <div class="footer-col">
+
+                <h3>Customer Service</h3>
+
+                <ul>
+
+                    <li><a href="/FAQ">FAQ</a></li>
+
+                    <li>
+                        <a href="/Terms">
+                            Terms of Service
+                        </a>
+                    </li>
+
+                    <li><a href="/Contact">Contact</a></li>
+
+                    <li><a href="/Returns">Returns</a></li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- SOCIAL MEDIA -->
+
+            <div class="footer-col">
+
+                <h3>Connect With Us</h3>
+
+                <div class="footer-social">
+
+                    <a href="#" aria-label="Facebook">f</a>
+
+                    <a href="#" aria-label="WhatsApp">✆</a>
+
+                    <a href="#" aria-label="Twitter">♥</a>
+
+                    <a href="#" aria-label="YouTube">▶</a>
+
+                    <a href="#" aria-label="Telegram">➤</a>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+
+        <div class="copyright">
+
+            © 2026 ROOPHUB. All Rights Reserved.
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+
+<!-- =========================
+     JAVASCRIPT
+========================= -->
+
+<script>
+
+
+/* =========================
+   HAMBURGER MENU
+========================= */
+
+const menuBtn = document.getElementById("menuBtn");
+
+const menu = document.getElementById("menu");
+
+menuBtn.addEventListener("click", function(event) {
+
+    event.stopPropagation();
+
+    menu.classList.toggle("active");
+
+    menuBtn.innerHTML =
+        menu.classList.contains("active") ? "✕" : "☰";
+
+});
+
+
+/* =========================
+   SIZE SELECTION
+========================= */
+
+const sizeButtons = document.querySelectorAll(".size-btn");
+
+const selectedSize = document.getElementById("selectedSize");
+
+sizeButtons.forEach(function(button) {
+
+    button.addEventListener("click", function() {
+
+        sizeButtons.forEach(function(btn) {
+            btn.classList.remove("active");
+        });
+
+        this.classList.add("active");
+
+        selectedSize.textContent = this.dataset.size;
+
+    });
+
+});
+
+
+/* =========================
+   CLOSE MENU OUTSIDE CLICK
+========================= */
+
+document.addEventListener("click", function(event) {
+
+    if (
+        !menu.contains(event.target) &&
+        !menuBtn.contains(event.target)
+    ) {
+
+        menu.classList.remove("active");
+
+        menuBtn.innerHTML = "☰";
+
+    }
+
+});
+
+
+/* =========================
+   CLOSE MENU AFTER CLICK
+========================= */
+
+menu.querySelectorAll("a").forEach(function(link) {
+
+    link.addEventListener("click", function() {
+
+        menu.classList.remove("active");
+
+        menuBtn.innerHTML = "☰";
+
+    });
+
+});
+
+
+</script>
+
+</body>
+</html>
