@@ -63,14 +63,14 @@ resetBannerTimer();
 // Replace each link "#" with the correct affiliate product URL before publishing.
 const products = [
     {  /* Laptop Aspire 14 */
-        name: "Acer Aspire 14 Laptop",
+        name: "Acer Aspire 14 (AS14-39) Laptop – AMD Ryzen 3 3200U, 8GB RAM, 512GB SSD",
         image: "indexImg/Acer Aspire 14 Product Showcase.png",
-        price: "3094", oldPrice: "4948", discount: "38%", rating: "3.2", link: "Mainfolder/AlltypeLaptop/Aceralltype/Acer14/aspire14.html"
+        price: "39990", oldPrice: "49480", discount: "53%", rating: "3.2", link: "Mainfolder/AlltypeLaptop/Aceralltype/Acer14/aspire14.html"
     },
-    {
-        name: "Remote Control Stunt Car 4WD 360 Degree",
-        image: "https://images.unsplash.com/photo-1594787318286-3d835c1d207f?auto=format&fit=crop&w=700&q=85",
-        price: "990", oldPrice: "2499", discount: "60%", rating: "4.6", link: "#"
+    {  /* Dell Laptop */
+        name: "Dell 14 D14260 AI PC Laptop (Intel Core Ultra 5 225U)",
+        image: "Mainfolder/AlltypeLaptop/Aceralltype/DellLaptop –IntelCoreUltra5Processor(Windows11Home)/Dell Laptop Featuring Diwali Diya Display.png",
+        price: "84990", oldPrice: "114828", discount: "26%", rating: "4.8", link: "Mainfolder/AlltypeLaptop/Aceralltype/DellLaptop –IntelCoreUltra5Processor(Windows11Home)/index.html"
     },
     {
         name: "Modern Stylish Men's Fashion Watch",
