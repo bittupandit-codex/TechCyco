@@ -72,10 +72,10 @@ const products = [
         image: "Mainfolder/AlltypeLaptop/Aceralltype/DellLaptop –IntelCoreUltra5Processor(Windows11Home)/Dell Laptop Featuring Diwali Diya Display.png",
         price: "84990", oldPrice: "114828", discount: "26%", rating: "4.8", link: "Mainfolder/AlltypeLaptop/Aceralltype/DellLaptop –IntelCoreUltra5Processor(Windows11Home)/index.html"
     },
-    {
-        name: "Modern Stylish Men's Fashion Watch",
-        image: "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=700&q=85",
-        price: "799", oldPrice: "1499", discount: "47%", rating: "4.5", link: "#"
+    { /*Mainfolder/AlltypeLaptop/Aceralltype/HP_Victus_Gaming_Laptop_(Intel_Core_i5_NVIDIA_GeForce_RTX_4050_6GB)*/
+        name: "HP Victus 15-fa2375TX Gaming Laptop (Intel Core i5 13th Gen 13420H, RTX 4050 6GB).",
+        image: "indexImg/Victus Gaming Laptop Product Showcase.png",
+        price: "116990", oldPrice: "165874", discount: "29%", rating: "4.5", link: "Mainfolder/AlltypeLaptop/Aceralltype/HP_Victus_Gaming_Laptop_(Intel_Core_i5_NVIDIA_GeForce_RTX_4050_6GB)/index.html"
     },
     {
         name: "Wireless Bluetooth Headphones",
