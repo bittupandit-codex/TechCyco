@@ -77,15 +77,15 @@ const products = [
         image: "indexImg/Victus Gaming Laptop Product Showcase.png",
         price: "116990", oldPrice: "165874", discount: "29%", rating: "4.5", link: "Mainfolder/AlltypeLaptop/Aceralltype/HP_Victus_Gaming_Laptop_(Intel_Core_i5_NVIDIA_GeForce_RTX_4050_6GB)/index.html"
     },
-    {
-        name: "Wireless Bluetooth Headphones",
-        image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=700&q=85",
-        price: "1299", oldPrice: "2499", discount: "48%", rating: "4.4", link: "#"
+    { /*Mainfolder/AlltypeLaptop/Aceralltype/HP_Victus_Gaming_Laptop_(Intel_Core_i5_NVIDIA_GeForce_RTX_4050_6GB)*/
+        name: " HP Victus 15 Gaming Laptop, Intel Core i5 13th Gen 13420H, 16GB RAM, 512GB SSD, NVIDIA GeForce RTX 4050 6GB Graphics, 144Hz FHD Display, Windows 11 Home, Mica Silver",
+        image: "indexImg/Victus Gaming Laptop Product Showcase.png",
+        price: "116990", oldPrice: "165874", discount: "29%", rating: "4.4", link: "Mainfolder/AlltypeLaptop/Aceralltype/HP_Victus_Gaming_Laptop_(Intel_Core_i5_NVIDIA_GeForce_RTX_4050_6GB)/index.html"
     },
     {
         name: "Stylish Sunglasses For Men And Women",
         image: "https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=700&q=85",
-        price: "499", oldPrice: "999", discount: "50%", rating: "4.3", link: "#"
+        price: "190", oldPrice: "₹16874", discount: "29%", rating: "4.3", link: "#"
     },
     {
         name: "Modern Home Decorative Table Lamp",
