@@ -77,10 +77,10 @@ const products = [
         image: "indexImg/Victus Gaming Laptop Product Showcase.png",
         price: "116990", oldPrice: "165874", discount: "29%", rating: "4.5", link: "Mainfolder/AlltypeLaptop/Aceralltype/HP_Victus_Gaming_Laptop_(Intel_Core_i5_NVIDIA_GeForce_RTX_4050_6GB)/index.html"
     },
-    { /*Mainfolder/AlltypeLaptop/Aceralltype/HP_Victus_Gaming_Laptop_(Intel_Core_i5_NVIDIA_GeForce_RTX_4050_6GB)*/
-        name: " HP Victus 15 Gaming Laptop, Intel Core i5 13th Gen 13420H, 16GB RAM, 512GB SSD, NVIDIA GeForce RTX 4050 6GB Graphics, 144Hz FHD Display, Windows 11 Home, Mica Silver",
-        image: "indexImg/Victus Gaming Laptop Product Showcase.png",
-        price: "116990", oldPrice: "165874", discount: "29%", rating: "4.4", link: "Mainfolder/AlltypeLaptop/Aceralltype/HP_Victus_Gaming_Laptop_(Intel_Core_i5_NVIDIA_GeForce_RTX_4050_6GB)/index.html"
+    { /*Mainfolder/AlltypeLaptop/Aceralltype/ASUS_ExpertBook_P3_(P3606)*/
+        name: " ASUS ExpertBook P3 (P3606) AI PC Laptop, Intel Core 5 Series 3 320, 16GB DDR5 RAM, 512GB SSD, 16-inch WUXGA Display, Windows 11 Home, MS Office 2024, Misty Grey",
+        image: "indexImg/ASUS ExpertBook P3 Business Laptop.png",
+        price: "87990", oldPrice: "173990", discount: "49%", rating: "4.4", link: "Mainfolder/AlltypeLaptop/Aceralltype/ASUS_ExpertBook_P3_(P3606)/index.html"
     },
     {
         name: "Stylish Sunglasses For Men And Women",
