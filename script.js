@@ -82,11 +82,17 @@ const products = [
         image: "indexImg/ASUS ExpertBook P3 Business Laptop.png",
         price: "87990", oldPrice: "173990", discount: "49%", rating: "4.4", link: "Mainfolder/AlltypeLaptop/Aceralltype/ASUS_ExpertBook_P3_(P3606)/index.html"
     },
-    {
-        name: "Stylish Sunglasses For Men And Women",
-        image: "https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=700&q=85",
-        price: "190", oldPrice: "₹16874", discount: "29%", rating: "4.3", link: "#"
-    },
+    
+{
+    name: "ASUS ExpertBook P1 Laptop Intel Core 3 100U (16GB RAM, 512GB SSD, 15.6-inch FHD Display, Windows 11 Home)",
+    image: "indexImg/ASUS_ExpertBookP3(P3606)image/ASUS ExpertBook P1 Business Laptop Ad.png",
+    price: "63999",
+    oldPrice: "109990",
+    discount: "42%",
+    rating: "4.7",
+    link: "Mainfolder/AlltypeLaptop/ASUS_ExpertBookP3(P3606)/index.html"
+},
+
     {
         name: "Modern Home Decorative Table Lamp",
         image: "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=700&q=85",
