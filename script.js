@@ -84,13 +84,13 @@ const products = [
     },
     
 {
-    name: "ASUS ExpertBook P1 Laptop Intel Core 3 100U (16GB RAM, 512GB SSD, 15.6-inch FHD Display, Windows 11 Home)",
-    image: "indexImg/ASUS_ExpertBookP3(P3606)image/ASUS ExpertBook P1 Business Laptop Ad.png",
-    price: "63999",
-    oldPrice: "109990",
-    discount: "42%",
-    rating: "4.7",
-    link: "Mainfolder/AlltypeLaptop/ASUS_ExpertBookP3(P3606)/index.html"
+    name: "Apple MacBook Air 15-inch (2026) Laptop with M5 Chip, 24GB Unified Memory, 1TB SSD, 15.3-inch Liquid Retina Display – Sky Blue",
+    image: "Index-images/Sleek Laptop with Abstract Blue Display.png",
+    price: "161900",
+    oldPrice: "179900",
+    discount: "10%",
+    rating: "4.6",
+    link: "Mainfolder/AlltypeLaptop/Apple 2026 MacBook Air 15-inch with M5 Chip – Sky Blue/index.html"
 },
 
     {
