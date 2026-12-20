@@ -509,3 +509,12 @@ body {
         transition-duration: .01ms !important;
     }
 }
+
+/* FAVICON IMAGE */
+.favicon {
+    width: 158px;
+    padding: 0;
+    margin: 0;
+    height: auto;
+    object-fit: contain;
+}
