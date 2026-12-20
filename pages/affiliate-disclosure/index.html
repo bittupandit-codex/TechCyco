@@ -1,34 +1,708 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Learn how affiliate links and partner relationships may support Techcyco.">
-  <title>Affiliate Disclosure — Techcyco</title>
-  <link rel="icon" type="image/jpeg" href="../../images/techcyco-favicon.jpeg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../css/style.css">
-  <link rel="stylesheet" href="../../css/document-pages.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Affiliate Disclosure | TechCyco</title>
+
+<meta name="description" content="Read the TechCyco affiliate disclosure to understand how affiliate links work, how we earn commissions, and how affiliate partnerships affect our website.">
+
+<link rel="canonical" href="https://techcyco.in/affiliate-disclosure.html">
+<link rel="icon" href="techcyco-logo.webp" type="image/webp">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f7fb;
+    color: #333;
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* HEADER */
+
+.header {
+    background: #fff;
+    width: 100%;
+    min-height: 75px;
+    padding: 12px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo img {
+    width: 160px;
+    height: auto;
+    display: block;
+}
+
+.menu-btn {
+    background: #d71920;
+    color: white;
+    border: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.nav-menu {
+    display: none;
+    position: absolute;
+    top: 75px;
+    right: 5%;
+    width: 200px;
+    background: white;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.nav-menu.active {
+    display: block;
+}
+
+.nav-menu a {
+    display: block;
+    padding: 12px 18px;
+    border-bottom: 1px solid #eee;
+    color: #333;
+    font-size: 14px;
+}
+
+.nav-menu a:hover {
+    background: #f7f7f7;
+    color: #d71920;
+}
+
+/* HERO */
+
+.hero {
+    background: linear-gradient(135deg, #123c70, #078acb);
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.hero h1 {
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    max-width: 700px;
+    margin: auto;
+    font-size: 16px;
+}
+
+/* CONTENT */
+
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.content-box {
+    background: white;
+    padding: 35px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.04);
+}
+
+.content-box h2 {
+    color: #183c69;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.content-box p {
+    color: #555;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.content-box ul {
+    padding-left: 22px;
+    color: #555;
+}
+
+.content-box li {
+    margin-bottom: 12px;
+}
+
+.highlight {
+    background: #fff5f5;
+    border-left: 4px solid #d71920;
+    padding: 20px;
+    border-radius: 6px;
+    margin-bottom: 25px;
+}
+
+.highlight p {
+    margin: 0;
+    color: #333;
+}
+
+/* FOOTER */
+
+.footer {
+    background: #fff5f5;
+    border-top: 3px solid #d71920;
+    padding: 35px 5% 20px;
+}
+
+.footer-top {
+    text-align: center;
+    max-width: 850px;
+    margin: auto;
+}
+
+.footer-logo {
+    width: 140px;
+    height: auto;
+    margin: 0 auto 20px;
+    display: block;
+}
+
+.footer-description {
+    font-size: 14px;
+    color: #444;
+    margin-bottom: 30px;
+}
+
+.footer-links {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 700px;
+    margin: auto;
+}
+
+.footer-column h3 {
+    font-size: 16px;
+    text-align: center;
+    border-bottom: 2px solid #d71920;
+    padding-bottom: 8px;
+    margin-bottom: 12px;
+    color: #222;
+}
+
+.footer-column a {
+    display: block;
+    text-align: center;
+    font-size: 13px;
+    color: #555;
+    padding: 4px;
+}
+
+.footer-column a:hover {
+    color: #d71920;
+}
+
+.social {
+    text-align: center;
+    margin-top: 25px;
+}
+
+.social h3 {
+    font-size: 16px;
+    margin-bottom: 15px;
+    color: #222;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+.social-icons a {
+    width: 35px;
+    height: 35px;
+    background: #1684df;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 17px;
+}
+
+.social-icons a:nth-child(2) {
+    background: #25c467;
+}
+
+.social-icons a:nth-child(3) {
+    background: #1684df;
+}
+
+.social-icons a:nth-child(4) {
+    background: #e60000;
+}
+
+.social-icons a:nth-child(5) {
+    background: #1684df;
+}
+
+.copyright {
+    border-top: 1px solid #eee;
+    margin-top: 25px;
+    padding-top: 15px;
+    text-align: center;
+    font-size: 12px;
+    color: #777;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 600px) {
+
+    .header {
+        padding: 12px 15px;
+        min-height: 65px;
+    }
+
+    .logo img {
+        width: 140px;
+    }
+
+    .nav-menu {
+        top: 65px;
+        right: 15px;
+    }
+
+    .hero {
+        padding: 45px 18px;
+    }
+
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    .container {
+        margin: 25px auto;
+        padding: 0 15px;
+    }
+
+    .content-box {
+        padding: 25px 20px;
+    }
+
+    .content-box h2 {
+        font-size: 22px;
+    }
+
+    .footer {
+        padding: 30px 15px 20px;
+    }
+
+    .footer-logo {
+        width: 130px;
+    }
+
+    .footer-links {
+        gap: 15px;
+    }
+}
+</style>
 </head>
-<body class="document-page">
-  <header class="document-header"><a class="brand" href="../../index.html" aria-label="Techcyco home"><img src="../../images/techcyco-logo.png" alt="TechCyco"></a><nav aria-label="Main navigation"><a href="../../index.html">Home</a><a href="../../index.html#products">Shop</a><a href="../contact-us/index.html">Contact</a></nav></header>
-  <main class="document-content">
-    <p class="document-eyebrow">HOW PARTNER LINKS WORK</p>
-    <h1>Affiliate Disclosure.</h1>
-    <p class="document-lede">Some links on Techcyco may take you to third-party shopping websites. Here is what that can mean for you.</p>
-    <article class="document-card">
-      <h2>What is an affiliate link?</h2>
-      <p>An affiliate link is a tracked link to a partner or seller. If you follow one and make a qualifying purchase, Techcyco may receive a commission or referral benefit from that partner. Where applicable, this does not add a separate charge to your purchase.</p>
-      <h2>Our recommendations</h2>
-      <p>We aim to share products that may be useful to our visitors. A partner relationship does not change the price or terms set by the seller, and it should not replace your own review of the product, seller, customer ratings and return policy.</p>
-      <h2>Third-party checkout</h2>
-      <p>When you leave Techcyco to shop on a partner website, that website handles the transaction under its own terms and privacy policy. The seller is responsible for confirming the order, payment, delivery and any return or refund.</p>
-      <div class="document-callout">Techcyco lists partner affiliations, including marketplaces shown on the website. Not every link is necessarily an affiliate link; qualifying links may provide a referral benefit.</div>
-      <p>For more information about an order, contact the seller shown at checkout or <a href="../contact-us/index.html">message Techcyco</a>.</p>
-    </article>
-  </main>
-  <footer class="document-footer"><div class="document-footer-inner"><p>© Techcyco. Thoughtful finds for everyday life.</p><nav aria-label="Footer navigation"><a href="../privacy-policy/index.html">Privacy</a><a href="../terms-and-conditions/index.html">Terms</a><a href="../shipping-policy/index.html">Shipping</a><a href="../return-refund/index.html">Returns</a><a href="../contact-us/index.html">Contact</a></nav></div></footer>
+
+<body>
+
+<!-- HEADER -->
+
+<header class="header">
+
+    <a href="index.html" class="logo" aria-label="TechCyco Home">
+        <img src="/Index-images/favicon111.webp" alt="TechCyco Logo">
+    </a>
+
+    <button class="menu-btn" id="menuBtn"
+    aria-label="Open menu" aria-expanded="false">
+        <i class="fas fa-bars"></i>
+    </button>
+
+    <nav class="nav-menu" id="navMenu">
+        <a href="index.html">Home</a>
+        <a href="index.html#products">Shop Products</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+        <a href="faq.html">FAQ</a>
+        <a href="affiliate-disclosure.html">Affiliate Disclosure</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+    </nav>
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+
+    <h1>Affiliate Disclosure</h1>
+
+    <p>
+        Transparency matters to us. Learn how affiliate
+        links work on TechCyco and how our website
+        may earn commissions.
+    </p>
+
+</section>
+
+<!-- CONTENT -->
+
+<main class="container">
+
+    <div class="highlight">
+
+        <p>
+            <strong>Affiliate Disclosure:</strong>
+            Some links on TechCyco may be affiliate links.
+            This means we may earn a commission if you
+            purchase a product through these links,
+            at no additional cost to you.
+        </p>
+
+    </div>
+
+    <section class="content-box">
+
+        <h2>1. What Is Affiliate Marketing?</h2>
+
+        <p>
+            Affiliate marketing is a business model in which
+            a website may earn a commission by referring
+            visitors to products or services offered by
+            third-party sellers.
+        </p>
+
+        <p>
+            When you click an affiliate link on TechCyco,
+            you may be redirected to a partner's website.
+            If you complete a qualifying purchase, we may
+            receive a commission from that partner.
+        </p>
+
+    </section>
+
+    <section class="content-box">
+
+        <h2>2. Our Affiliate Partnerships</h2>
+
+        <p>
+            TechCyco may participate in affiliate marketing
+            programs operated by online shopping platforms
+            and other third-party companies.
+        </p>
+
+        <p>
+            These may include:
+        </p>
+
+        <ul>
+            <li>Amazon</li>
+            <li>Flipkart</li>
+            <li>Meesho</li>
+            <li>Myntra</li>
+            <li>ClickBank</li>
+            <li>Other affiliate networks and shopping partners</li>
+        </ul>
+
+        <p>
+            The availability of specific affiliate programs
+            may change over time.
+        </p>
+
+    </section>
+
+    <section class="content-box">
+
+        <h2>3. No Additional Cost to You</h2>
+
+        <p>
+            Using an affiliate link on TechCyco generally
+            does not increase the price you pay for a product.
+        </p>
+
+        <p>
+            The commission, if any, is paid by the affiliate
+            partner according to its program terms.
+        </p>
+
+    </section>
+
+    <section class="content-box">
+
+        <h2>4. Product Information and Recommendations</h2>
+
+        <p>
+            We aim to help visitors discover products by
+            sharing product information, descriptions,
+            and shopping links.
+        </p>
+
+        <p>
+            Product prices, discounts, availability,
+            specifications, shipping conditions, and
+            return policies may change without notice.
+        </p>
+
+        <p>
+            Please verify the latest product information
+            directly on the seller's website before
+            completing a purchase.
+        </p>
+
+    </section>
+
+    <section class="content-box">
+
+        <h2>5. Independent Purchasing Decisions</h2>
+
+        <p>
+            Our website provides information to help
+            visitors explore shopping options.
+        </p>
+
+        <p>
+            We encourage visitors to compare products,
+            review seller details, read customer feedback,
+            and make purchasing decisions based on
+            their own needs and preferences.
+        </p>
+
+    </section>
+
+    <section class="content-box">
+
+        <h2>6. Third-Party Websites</h2>
+
+        <p>
+            When you leave TechCyco through an affiliate
+            link, you are visiting an external website
+            operated by another company.
+        </p>
+
+        <p>
+            Purchases, payments, customer service,
+            shipping, refunds, and returns are handled
+            according to the policies of the relevant seller.
+        </p>
+
+        <p>
+            We recommend reviewing the third-party
+            website's terms and privacy policy.
+        </p>
+
+    </section>
+
+    <section class="content-box">
+
+        <h2>7. Advertising and Affiliate Links</h2>
+
+        <p>
+            TechCyco may display advertisements or use
+            advertising services such as Google AdSense
+            if available on the website.
+        </p>
+
+        <p>
+            Advertising and affiliate links may help
+            support the operation and maintenance of
+            our website.
+        </p>
+
+    </section>
+
+    <section class="content-box">
+
+        <h2>8. Contact Us</h2>
+
+        <p>
+            If you have any questions about this Affiliate
+            Disclosure or our website, please contact us
+            through our Contact Us page.
+        </p>
+
+        <p>
+            <a href="contact.html"
+            style="color:#d71920;font-weight:bold;">
+            Contact TechCyco
+            </a>
+        </p>
+
+    </section>
+
+    <section class="content-box">
+
+        <h2>9. Updates to This Disclosure</h2>
+
+        <p>
+            We may update this Affiliate Disclosure
+            from time to time to reflect changes in
+            our website, affiliate partnerships,
+            or applicable requirements.
+        </p>
+
+        <p>
+            Visitors are encouraged to review this
+            page periodically.
+        </p>
+
+        <p>
+            <strong>Last Updated:</strong> December 20, 2026
+        </p>
+
+    </section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+    <div class="footer-top">
+
+        <a href="index.html">
+            <img src="/Index-images/favicon111.webp"
+            alt="TechCyco"
+            class="footer-logo">
+        </a>
+
+        <p class="footer-description">
+            Techcyco helps visitors discover useful products
+            through affiliate partnerships. We aim to make
+            product research easier by sharing product details,
+            recommendations, and links to shopping partners.
+        </p>
+
+    </div>
+
+    <div class="footer-links">
+
+        <div class="footer-column">
+
+            <h3>Quick Links</h3>
+
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="affiliate-disclosure.html">Affiliate Disclosure</a>
+            <a href="privacy-policy.html">Privacy Policy</a>
+            <a href="terms.html">Terms of Service</a>
+            <a href="disclaimer.html">Disclaimer</a>
+
+        </div>
+
+        <div class="footer-column">
+
+            <h3>Information</h3>
+
+            <a href="faq.html">FAQ</a>
+            <a href="contact.html">Contact</a>
+            <a href="important-information.html">Important Information</a>
+
+        </div>
+
+    </div>
+
+    <div class="social">
+
+        <h3>Connect With Us</h3>
+
+        <div class="social-icons">
+
+            <a href="YOUR_FACEBOOK_URL" aria-label="Facebook">
+                <i class="fab fa-facebook-f"></i>
+            </a>
+
+            <a href="YOUR_WHATSAPP_URL" aria-label="WhatsApp">
+                <i class="fab fa-whatsapp"></i>
+            </a>
+
+            <a href="YOUR_TWITTER_URL" aria-label="Twitter">
+                <i class="fab fa-twitter"></i>
+            </a>
+
+            <a href="YOUR_YOUTUBE_URL" aria-label="YouTube">
+                <i class="fab fa-youtube"></i>
+            </a>
+
+            <a href="YOUR_TELEGRAM_URL" aria-label="Telegram">
+                <i class="fab fa-telegram"></i>
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        <p>&copy; 2026 TechCyco.in. All Rights Reserved.</p>
+    </div>
+
+</footer>
+
+<!-- MENU SCRIPT -->
+
+<script>
+
+const menuBtn = document.getElementById("menuBtn");
+const navMenu = document.getElementById("navMenu");
+
+menuBtn.addEventListener("click", function () {
+
+    navMenu.classList.toggle("active");
+
+    const isOpen = navMenu.classList.contains("active");
+
+    menuBtn.setAttribute("aria-expanded", isOpen);
+
+    menuBtn.innerHTML = isOpen
+        ? '<i class="fas fa-times"></i>'
+        : '<i class="fas fa-bars"></i>';
+
+});
+
+document.addEventListener("click", function(event) {
+
+    if (!menuBtn.contains(event.target) &&
+        !navMenu.contains(event.target)) {
+
+        navMenu.classList.remove("active");
+
+        menuBtn.setAttribute("aria-expanded", "false");
+
+        menuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+
+    }
+
+});
+
+</script>
+
 </body>
 </html>

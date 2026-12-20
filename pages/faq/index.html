@@ -1,40 +1,496 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Frequently asked questions about shopping with Techcyco.">
-  <title>FAQ — Techcyco</title>
-  <link rel="icon" type="image/jpeg" href="../../images/techcyco-favicon.jpeg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../css/style.css">
-  <link rel="stylesheet" href="../../css/document-pages.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FAQ - TechCyco</title>
+    <meta name="description" content="Find answers to frequently asked questions about TechCyco, product information, affiliate links, and shopping.">
+
+    <link rel="icon" href="techcyco-logo.webp" type="image/webp">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #ffffff;
+            color: #222;
+            line-height: 1.7;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* Header */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 7%;
+            background: #fff;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo img {
+            width: 160px;
+            max-height: 65px;
+            object-fit: contain;
+        }
+
+        .menu-btn {
+            font-size: 30px;
+            color: #d71920;
+            background: none;
+            border: none;
+            cursor: pointer;
+        }
+
+        nav {
+            display: none;
+            position: absolute;
+            top: 100%;
+            right: 7%;
+            width: 220px;
+            background: white;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        nav.active {
+            display: block;
+        }
+
+        nav a {
+            display: block;
+            padding: 12px 18px;
+            border-bottom: 1px solid #eee;
+            color: #333;
+        }
+
+        nav a:hover {
+            background: #fff0f0;
+            color: #d71920;
+        }
+
+        /* FAQ Hero */
+        .hero {
+            background: linear-gradient(135deg, #fff1f1, #ffffff);
+            text-align: center;
+            padding: 65px 20px;
+        }
+
+        .hero h1 {
+            font-size: 38px;
+            color: #d71920;
+            margin-bottom: 12px;
+        }
+
+        .hero p {
+            max-width: 650px;
+            margin: auto;
+            color: #555;
+        }
+
+        /* FAQ Content */
+        .faq-container {
+            max-width: 900px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+
+        .faq-container h2 {
+            color: #d71920;
+            margin: 35px 0 20px;
+            font-size: 25px;
+        }
+
+        .faq-item {
+            border: 1px solid #eee;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            overflow: hidden;
+            background: #fff;
+        }
+
+        .faq-item summary {
+            padding: 18px 20px;
+            font-weight: bold;
+            cursor: pointer;
+            list-style: none;
+            position: relative;
+            padding-right: 45px;
+        }
+
+        .faq-item summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .faq-item summary::after {
+            content: "+";
+            position: absolute;
+            right: 20px;
+            color: #d71920;
+            font-size: 23px;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+
+        .faq-item[open] summary::after {
+            content: "−";
+        }
+
+        .faq-item summary:hover {
+            background: #fff5f5;
+            color: #d71920;
+        }
+
+        .faq-answer {
+            padding: 0 20px 20px;
+            color: #555;
+        }
+
+        .contact-box {
+            text-align: center;
+            background: #fff5f5;
+            padding: 30px 20px;
+            border-radius: 10px;
+            margin: 45px 0;
+        }
+
+        .contact-box h2 {
+            margin-top: 0;
+        }
+
+        .contact-btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 12px 25px;
+            background: #d71920;
+            color: white;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        .contact-btn:hover {
+            background: #b51218;
+        }
+
+        /* Footer */
+        footer {
+            background: #fff5f5;
+            border-top: 3px solid #d71920;
+            padding: 40px 7% 20px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 35px;
+        }
+
+        .footer-logo img {
+            width: 150px;
+            max-height: 60px;
+            object-fit: contain;
+        }
+
+        footer h3 {
+            color: #d71920;
+            margin-bottom: 15px;
+        }
+
+        footer p {
+            color: #555;
+            font-size: 14px;
+        }
+
+        footer ul {
+            list-style: none;
+        }
+
+        footer ul li {
+            margin-bottom: 8px;
+        }
+
+        footer ul a {
+            color: #444;
+            font-size: 14px;
+        }
+
+        footer ul a:hover {
+            color: #d71920;
+        }
+
+        .copyright {
+            border-top: 1px solid #e8dada;
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 20px;
+            color: #666;
+            font-size: 13px;
+        }
+
+        @media (max-width: 700px) {
+            header {
+                padding: 12px 5%;
+            }
+
+            .logo img {
+                width: 130px;
+            }
+
+            .hero {
+                padding: 45px 18px;
+            }
+
+            .hero h1 {
+                font-size: 30px;
+            }
+
+            .faq-container {
+                margin: 30px auto;
+            }
+
+            .faq-container h2 {
+                font-size: 22px;
+            }
+
+            .faq-item summary {
+                font-size: 15px;
+                padding: 16px 40px 16px 15px;
+            }
+
+            .faq-answer {
+                padding: 0 15px 18px;
+                font-size: 14px;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr;
+                gap: 25px;
+            }
+
+            footer {
+                padding: 35px 6% 20px;
+            }
+        }
+    </style>
 </head>
-<body class="document-page">
-  <header class="document-header"><a class="brand" href="../../index.html" aria-label="Techcyco home"><img src="../../images/techcyco-logo.png" alt="TechCyco"></a><nav aria-label="Main navigation"><a href="../../index.html">Home</a><a href="../../index.html#products">Shop</a><a href="../contact-us/index.html">Contact</a></nav></header>
-  <main class="document-content">
-    <p class="document-eyebrow">QUICK ANSWERS</p>
-    <h1>Frequently asked questions.</h1>
-    <p class="document-lede">A few helpful details about Techcyco products, orders and shopping partners.</p>
-    <article class="document-card">
-      <h2>What does Techcyco sell?</h2>
-      <p>Techcyco features watches, belts, jewellery, sunglasses and other everyday finds. The range can change, so check the current product page or linked seller listing for availability and details.</p>
-      <h2>How do I place an order?</h2>
-      <p>Use the order instructions shown on the product page. Some orders can be started through WhatsApp; other products may link to an external shopping partner. Review the price, seller and order terms before confirming.</p>
-      <h2>How can I check product availability or details?</h2>
-      <p>Check the product page or partner listing for the most current information. You can also <a href="../contact-us/index.html">contact us</a> before ordering.</p>
-      <h2>When will my order arrive?</h2>
-      <p>Delivery estimates and charges depend on the product, seller and delivery location. Check the estimate shown at checkout or ask us to confirm the details before you place an order. See our <a href="../shipping-policy/index.html">Shipping Policy</a>.</p>
-      <h2>Can I return an item or request a refund?</h2>
-      <p>Eligibility depends on where and how the product was purchased and the applicable seller policy. Review the <a href="../return-refund/index.html">Return &amp; Refund Policy</a> and the terms shown at checkout. Contact us promptly if there is a problem.</p>
-      <h2>How do I get help with an order?</h2>
-      <p>Visit <a href="../order-support/index.html">Order Support</a> or message us on WhatsApp with your order reference. Do not send passwords, OTPs or payment credentials.</p>
-      <h2>Does Techcyco use affiliate links?</h2>
-      <p>Some product links may be affiliate links. Read our <a href="../affiliate-disclosure/index.html">Affiliate Disclosure</a> for details.</p>
-    </article>
-  </main>
-  <footer class="document-footer"><div class="document-footer-inner"><p>© Techcyco. Thoughtful finds for everyday life.</p><nav aria-label="Footer navigation"><a href="../privacy-policy/index.html">Privacy</a><a href="../terms-and-conditions/index.html">Terms</a><a href="../shipping-policy/index.html">Shipping</a><a href="../return-refund/index.html">Returns</a><a href="../contact-us/index.html">Contact</a></nav></div></footer>
+
+<body>
+
+<header>
+    <a href="index.html" class="logo">
+        <img src="/Index-images/favicon111.webp" alt="TechCyco Logo">
+    </a>
+
+    <button class="menu-btn" id="menuBtn" aria-label="Open Menu">
+        ☰
+    </button>
+
+    <nav id="menu">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop Products</a>
+        <a href="about.html">About Us</a>
+        <a href="affiliate-disclosure.html">Affiliate Disclosure</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Contact Us</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Frequently Asked Questions</h1>
+    <p>
+        Find answers to common questions about TechCyco, product information,
+        affiliate links, and your shopping experience.
+    </p>
+</section>
+
+<main class="faq-container">
+
+    <h2>About TechCyco</h2>
+
+    <details class="faq-item">
+        <summary>What is TechCyco?</summary>
+        <div class="faq-answer">
+            TechCyco is an online product discovery platform that helps visitors
+            explore products, compare options, and find useful shopping information.
+        </div>
+    </details>
+
+    <details class="faq-item">
+        <summary>Does TechCyco sell products directly?</summary>
+        <div class="faq-answer">
+            TechCyco may display product information and links to third-party
+            shopping websites. Unless a page clearly states otherwise, purchases
+            are completed on the partner retailer's website, not on TechCyco.
+        </div>
+    </details>
+
+    <details class="faq-item">
+        <summary>How can I contact TechCyco?</summary>
+        <div class="faq-answer">
+            You can visit our Contact Us page to send an inquiry about our website,
+            product listings, or other general questions.
+        </div>
+    </details>
+
+    <h2>Products and Shopping</h2>
+
+    <details class="faq-item">
+        <summary>Are the products listed on TechCyco genuine?</summary>
+        <div class="faq-answer">
+            Product listings and shopping links may direct you to third-party
+            retailers or sellers. Please review the seller information, product
+            description, ratings, and policies on the retailer's website before
+            purchasing.
+        </div>
+    </details>
+
+    <details class="faq-item">
+        <summary>Are product prices always accurate?</summary>
+        <div class="faq-answer">
+            Product prices, availability, offers, and specifications may change
+            without notice. Please check the final price and product details on
+            the retailer's website before placing an order.
+        </div>
+    </details>
+
+    <details class="faq-item">
+        <summary>Can I order products directly from TechCyco?</summary>
+        <div class="faq-answer">
+            If a product link redirects you to another shopping website, you must
+            complete your order through that website. The retailer's checkout,
+            delivery, payment, and return policies will apply.
+        </div>
+    </details>
+
+    <details class="faq-item">
+        <summary>Who handles shipping, returns, and refunds?</summary>
+        <div class="faq-answer">
+            For purchases made through third-party retailers, shipping, returns,
+            cancellations, and refunds are generally handled by the retailer or
+            seller. Please contact them directly for order-related assistance.
+        </div>
+    </details>
+
+    <h2>Affiliate Marketing</h2>
+
+    <details class="faq-item">
+        <summary>What are affiliate links?</summary>
+        <div class="faq-answer">
+            Affiliate links are special links that may allow a website to earn
+            a commission when a visitor makes a qualifying purchase through them.
+        </div>
+    </details>
+
+    <details class="faq-item">
+        <summary>Does TechCyco earn commissions from purchases?</summary>
+        <div class="faq-answer">
+            Some links on TechCyco may be affiliate links. If you purchase through
+            a qualifying affiliate link, we may receive a commission at no
+            additional cost to you. Please read our Affiliate Disclosure page
+            for more information.
+        </div>
+    </details>
+
+    <details class="faq-item">
+        <summary>Does using an affiliate link increase the price?</summary>
+        <div class="faq-answer">
+            Affiliate commissions generally do not add an extra charge to your
+            purchase. However, the retailer's listed price, taxes, shipping,
+            and other applicable fees will still apply.
+        </div>
+    </details>
+
+    <details class="faq-item">
+        <summary>Does TechCyco guarantee product quality?</summary>
+        <div class="faq-answer">
+            TechCyco provides product discovery and information. Product quality,
+            warranties, and seller guarantees are determined by the product
+            manufacturer, retailer, or seller.
+        </div>
+    </details>
+
+    <div class="contact-box">
+        <h2>Still Have Questions?</h2>
+        <p>
+            If you need more information, please visit our Contact Us page.
+        </p>
+        <a href="contact.html" class="contact-btn">Contact Us</a>
+    </div>
+
+</main>
+
+<footer>
+    <div class="footer-content">
+
+        <div>
+            <a href="index.html" class="footer-logo">
+                <img src="/Index-images/favicon111.webp" alt="TechCyco Logo">
+            </a>
+
+            <p>
+                TechCyco helps visitors discover products and explore shopping
+                options through helpful product information and external links.
+                Some links may be affiliate links.
+            </p>
+        </div>
+
+        <div>
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop Products</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <h3>Information</h3>
+            <ul>
+                <li><a href="affiliate-disclosure.html">Affiliate Disclosure</a></li>
+                <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                <li><a href="terms.html">Terms & Conditions</a></li>
+                <li><a href="disclaimer.html">Disclaimer</a></li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        © 2026 TechCyco. All Rights Reserved.
+    </div>
+</footer>
+
+<script>
+    const menuBtn = document.getElementById("menuBtn");
+    const menu = document.getElementById("menu");
+
+    menuBtn.addEventListener("click", function () {
+        menu.classList.toggle("active");
+    });
+
+    document.addEventListener("click", function (event) {
+        if (!menu.contains(event.target) && !menuBtn.contains(event.target)) {
+            menu.classList.remove("active");
+        }
+    });
+</script>
+
 </body>
 </html>
