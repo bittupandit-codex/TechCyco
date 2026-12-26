@@ -83,31 +83,24 @@ const products = [
         price: "87990", oldPrice: "173990", discount: "49%", rating: "4.4", link: "Mainfolder/AlltypeLaptop/Aceralltype/ASUS_ExpertBook_P3_(P3606)/index.html"
     },
     
-{
+{ /*Mainfolder/AlltypeLaptop/Apple 2026 MacBook Air 15-inch with M5 Chip – Sky Blue*/
     name: "Apple MacBook Air 15-inch (2026) Laptop with M5 Chip, 24GB Unified Memory, 1TB SSD, 15.3-inch Liquid Retina Display – Sky Blue",
     image: "Index-images/Sleek Laptop with Abstract Blue Display.png",
     price: "161900",
     oldPrice: "179900",
     discount: "10%",
-    rating: "4.6",
+    rating: "4.9",
     link: "Mainfolder/AlltypeLaptop/Apple 2026 MacBook Air 15-inch with M5 Chip – Sky Blue/index.html"
 },
 
-    {
-        name: "Modern Home Decorative Table Lamp",
-        image: "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=700&q=85",
-        price: "899", oldPrice: "1799", discount: "50%", rating: "4.5", link: "#"
-    },
-    {
-        name: "Stylish Women's Handbag For Everyday Use",
-        image: "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=700&q=85",
-        price: "699", oldPrice: "1499", discount: "53%", rating: "4.2", link: "#"
-    },
-    {
-        name: "Wireless Portable Bluetooth Speaker",
-        image: "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=700&q=85",
-        price: "1199", oldPrice: "2299", discount: "48%", rating: "4.5", link: "#"
-    }
+    /*Mainfolder/AlltypeLaptop/Apple_Mac_mini_M4_Pro*/
+   {
+    name: "Apple Mac mini M4 Pro (Apple M4 Pro, 16GB RAM, 512GB SSD) Desktop Computer",
+    image: "Index-images/Minimalist Silver Mini Computer.png",
+    price: "1999000", oldPrice: "2499000", discount: "20%", rating: "4.7",
+    link: "Mainfolder/AlltypeLaptop/Apple_Mac_mini_M4_Pro/index.html"
+},
+
 ];
 
 // DISPLAY PRODUCTS
